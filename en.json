@@ -1,0 +1,460 @@
+{
+  "field": "Field account and compiler’s notes on industrial projects in Iran",
+  "copy": {
+    "title": "Mapping AI Project Challenges in Iranian Industries",
+    "brand": "AI in Iran",
+    "subtitle": "A field guide to industrial projects",
+    "intro": "Explore technical, organizational and contractual obstacles before committing to a schedule or deploying an AI system.",
+    "effect": ["Delay, stalled", "delivery or", "lost value"],
+    "stages": [
+      "Define the need",
+      "Feasibility",
+      "Pilot",
+      "Contract",
+      "Development",
+      "Deployment",
+      "Handover and support"
+    ],
+    "macro": [
+      "Technology sanctions",
+      "Compute and GPU capacity",
+      "Skilled migration",
+      "International services",
+      "Venture capital",
+      "Policy and governance",
+      "Model development economics"
+    ],
+    "hypotheses": [
+      "Financial incentives",
+      "Loss of authority",
+      "Reduced dependence on one expert",
+      "Visibility of process weaknesses",
+      "Conflicts with former contractors",
+      "Concerns about transparency",
+      "Job displacement",
+      "Conflicting team metrics"
+    ],
+    "mindsets": [
+      ["We have data.", "Can we use it for this decision?"],
+      ["The model should always be right.", "When should a person take over?"],
+      [
+        "The prototype works.",
+        "Have we tested production security and support?"
+      ],
+      [
+        "Three months should be enough.",
+        "How long does data preparation take?"
+      ],
+      ["95% accuracy sounds great.", "What is the cost of each type of error?"],
+      [
+        "The project is delivered.",
+        "Who monitors performance after a line change?"
+      ]
+    ],
+    "before": "What should we test before the main contract?",
+    "steps": [
+      {
+        "title": "Internal preparation",
+        "body": "The field account suggests six to twelve months for a broad organizational review. Duration depends on scope.",
+        "deliverables": [
+          "Production estimates the cost of downtime.",
+          "Data and security staff check event coverage and processing permissions.",
+          "Choose a problem and log unresolved dependencies."
+        ]
+      },
+      {
+        "title": "Trial engagement",
+        "body": "Consider one to two months on one problem. Agree on cost, confidentiality, access and deliverables first. Adapt the duration to the problem.",
+        "deliverables": [
+          "Pick one machine, decision, test and stopping rule.",
+          "Compare a model with current practice on a real shift.",
+          "Review error costs and support before proceeding, addressing gaps or stopping."
+        ]
+      }
+    ],
+    "example": "How can a technical constraint become a contract dispute?",
+    "scenario": "A team has a sample file for predictive maintenance, but the controller cannot record continuously. A deadline set independently of data access can turn this into a dispute. Test the live feed in the approved environment first.",
+    "note": "This guide draws on one field account and the compiler’s notes. It cannot establish prevalence or rank problems across Iran. Delay alone does not establish intent. Discuss contractual issues with legal counsel.",
+    "contribute": "Describe the stage, obstacle, effect, action and outcome. Link to public evidence where available. Remove names, identifying details and confidential information before posting.",
+    "stageGuide": "Each issue appears at the earliest suggested checkpoint. Its effects may emerge later.",
+    "validation": {
+      "unverified": "Needs independent validation"
+    }
+  },
+  "items": {
+    "A1": {
+      "short": "Misaligned goals",
+      "title": "Different definitions of project success",
+      "why": "A correct warning may arrive too late to prevent downtime.",
+      "cause": "No shared decision example.",
+      "sign": "The team reports accuracy while the client asks about downtime.",
+      "impact": "Tests pass but downtime persists.",
+      "action": "Record a decision the prediction should change.",
+      "fix": "Reassess one shift and rewrite acceptance criteria.",
+      "owner": "Production and delivery leads"
+    },
+    "A2": {
+      "short": "Missing liaison",
+      "title": "No bridge between production and software teams",
+      "why": "A planned stop can resemble failure in the logs.",
+      "cause": "Process experts miss design reviews.",
+      "sign": "Developers cannot interpret line events.",
+      "impact": "Bad training labels.",
+      "action": "Involve a process specialist.",
+      "fix": "Review ambiguous labels with operators.",
+      "owner": "Both parties"
+    },
+    "A3": {
+      "short": "Instant results",
+      "title": "Expectation of immediate delivery",
+      "why": "A prototype leaves data preparation and validation work.",
+      "cause": "A demo is mistaken for a product.",
+      "sign": "A deadline precedes access to sample data.",
+      "impact": "Field testing is cut short.",
+      "action": "Separate trial and deployment dates.",
+      "fix": "Replan with two acceptance gates.",
+      "owner": "Project lead"
+    },
+    "B1": {
+      "short": "Solution first",
+      "title": "Choosing AI before understanding the problem",
+      "why": "Adjusting a sensor might be sufficient.",
+      "cause": "Funding is tied to a technology.",
+      "sign": "A tender specifies a model before diagnosis.",
+      "impact": "Unnecessary cost.",
+      "action": "Compare simple alternatives.",
+      "fix": "Benchmark against current practice.",
+      "owner": "Client team"
+    },
+    "B2": {
+      "short": "No internal owner",
+      "title": "No empowered internal coordinator",
+      "why": "Multiple units must grant access.",
+      "cause": "No decision owner.",
+      "sign": "Approvals stall between units.",
+      "impact": "Less time to test.",
+      "action": "Assign authority and time.",
+      "fix": "Appoint an owner and backup for open requests.",
+      "owner": "Client"
+    },
+    "B3": {
+      "short": "Early tender",
+      "title": "Tendering before data preparation",
+      "why": "Bidders price different assumptions.",
+      "cause": "Procurement starts before a feasibility review.",
+      "sign": "The winning bidder must find data sources.",
+      "impact": "Scope shifts and estimates diverge.",
+      "action": "Prepare samples before bidding.",
+      "fix": "Clarify specifications consistently and review estimates.",
+      "owner": "Client team"
+    },
+    "C1": {
+      "short": "Rare events",
+      "title": "Too few failure examples",
+      "why": "Long normal operation can hide a shortage of fault data.",
+      "cause": "Only ordinary runs are retained.",
+      "sign": "Many records but few breakdowns.",
+      "impact": "High accuracy despite missed failures.",
+      "action": "Check event coverage by shift.",
+      "fix": "Match repair logs to samples and limit scope.",
+      "owner": "Analyst and production"
+    },
+    "C2": {
+      "short": "Sensor errors",
+      "title": "Missing observations and poor data quality",
+      "why": "Clock skew can make a later event look predictive.",
+      "cause": "Calibration or time mismatch.",
+      "sign": "Gaps and unsynchronized signals.",
+      "impact": "Spurious associations.",
+      "action": "Check times, units and missing values.",
+      "fix": "Flag bad periods and retest.",
+      "owner": "Data engineer"
+    },
+    "C3": {
+      "short": "Low sampling rate",
+      "title": "Sampling misses short events",
+      "why": "A brief spike can disappear between readings.",
+      "cause": "Storage dictates the rate.",
+      "sign": "Hourly readings for events lasting seconds.",
+      "impact": "Early warnings vanish.",
+      "action": "Compare intervals with event length.",
+      "fix": "Trial a higher approved rate.",
+      "owner": "Process expert"
+    },
+    "D1": {
+      "short": "No export path",
+      "title": "No data export from machinery",
+      "why": "A local display need not retain history.",
+      "cause": "No documented interface.",
+      "sign": "Values are visible but unavailable for analysis.",
+      "impact": "Training data never arrives.",
+      "action": "Trace the approved transfer path.",
+      "fix": "Test one authorized export end to end.",
+      "owner": "Automation team"
+    },
+    "D2": {
+      "short": "PLC limits",
+      "title": "Controller capacity constraints",
+      "why": "Logging competes with control work.",
+      "cause": "Shared processing or storage limits.",
+      "sign": "Free PLC capacity is unknown.",
+      "impact": "Required frequency is unattainable.",
+      "action": "Ask equipment owners to review headroom.",
+      "fix": "Test separate logging in a safe environment.",
+      "owner": "Automation team"
+    },
+    "D3": {
+      "short": "Pipeline gaps",
+      "title": "Data pipeline interruptions",
+      "why": "A sample file cannot guarantee fresh inputs.",
+      "cause": "Manual export or unreliable connection.",
+      "sign": "Regular transfers fail.",
+      "impact": "Stale or missing warnings.",
+      "action": "Record interruptions and assign ownership.",
+      "fix": "Flag stale results and use an approved fallback.",
+      "owner": "Data engineer"
+    },
+    "E1": {
+      "short": "Data restrictions",
+      "title": "Data cannot leave the plant",
+      "why": "Local compute may be necessary.",
+      "cause": "Security policy restricts offsite processing.",
+      "sign": "The design assumes external hosting.",
+      "impact": "Unplanned costs and approval delays.",
+      "action": "Confirm the permitted environment.",
+      "fix": "Revise the design with security staff.",
+      "owner": "Security and delivery teams"
+    },
+    "E2": {
+      "short": "Onsite access",
+      "title": "Limited remote support",
+      "why": "Travel and entry approval take time.",
+      "cause": "Production networks restrict remote access.",
+      "sign": "Repeated visits are missing from estimates.",
+      "impact": "Longer repairs.",
+      "action": "Trial an onsite work session.",
+      "fix": "Train local support and budget visits.",
+      "owner": "Project lead"
+    },
+    "E3": {
+      "short": "Install approval",
+      "title": "Missing deployment permission",
+      "why": "Lab approval may exclude production.",
+      "cause": "Separate review processes.",
+      "sign": "A ready prototype cannot be installed.",
+      "impact": "The pilot stalls.",
+      "action": "Identify approvals and installer early.",
+      "fix": "Schedule a security acceptance test.",
+      "owner": "IT"
+    },
+    "F1": {
+      "short": "Incentive gaps",
+      "title": "Conflicts of interest across staff and contractors",
+      "why": "Production bonuses can conflict with maintenance stops. Check workload and permissions before inferring intent.",
+      "cause": "Rewards or authority may change.",
+      "sign": "Staff worry about roles or unit metrics diverge.",
+      "impact": "Incomplete feedback affects trust.",
+      "action": "Involve affected staff in decisions.",
+      "fix": "Review concerns privately and agree on revised roles.",
+      "owner": "Unit lead"
+    },
+    "F2": {
+      "short": "Single contact",
+      "title": "Reliance on a single liaison",
+      "why": "One absence can block both data and expertise.",
+      "cause": "Undocumented access routes.",
+      "sign": "Requests stall together.",
+      "impact": "Testing and repair stop.",
+      "action": "Name an alternate.",
+      "fix": "Authorize and rehearse handover.",
+      "owner": "Client"
+    },
+    "F3": {
+      "short": "No staff time",
+      "title": "Executive support without operational time",
+      "why": "Approval does not create spare capacity.",
+      "cause": "No time allocated in shift plans.",
+      "sign": "Staff cannot join reviews.",
+      "impact": "Field tests slip.",
+      "action": "Track a real request.",
+      "fix": "Agree on a test window with supervisors.",
+      "owner": "Both parties"
+    },
+    "G1": {
+      "short": "Unequal terms",
+      "title": "Unequal bargaining power and obligations",
+      "why": "A client may control inputs while the supplier bears all penalties.",
+      "cause": "One side sets dates and controls resources.",
+      "sign": "Delivery is dated but inputs are not.",
+      "impact": "A dispute over delay costs.",
+      "action": "Document dependencies, owners and dates.",
+      "fix": "Collect records and consult counsel on rescheduling.",
+      "owner": "Both parties"
+    },
+    "G2": {
+      "short": "Biased referee",
+      "title": "Arbitrator independence in doubt",
+      "why": "A sound technical review may not settle disputes if trust is missing.",
+      "cause": "Undisclosed affiliations.",
+      "sign": "A party questions independence or competence.",
+      "impact": "Disputes last longer.",
+      "action": "Check expertise, independence and consent.",
+      "fix": "Review disclosure and alternatives with counsel.",
+      "owner": "Both parties"
+    },
+    "G3": {
+      "short": "Unclear mediator",
+      "title": "Unclear role of the referring organization",
+      "why": "Making introductions confers no authority to decide.",
+      "cause": "No written mandate.",
+      "sign": "The parties expect the introducer to intervene.",
+      "impact": "Resolution is delayed.",
+      "action": "Separate referral, supervision and arbitration.",
+      "fix": "Confirm the formal dispute route.",
+      "owner": "Both parties"
+    },
+    "G4": {
+      "short": "Exit terms",
+      "title": "Unclear termination terms",
+      "why": "Partial work raises questions of payment and use.",
+      "cause": "Only successful delivery was discussed.",
+      "sign": "Rights and balances remain unclear.",
+      "impact": "Settlement stalls.",
+      "action": "Review exit conditions and cure periods with counsel.",
+      "fix": "Collect records for legal review.",
+      "owner": "Both parties"
+    },
+    "H1": {
+      "short": "No deadline",
+      "title": "No milestone deadlines",
+      "why": "New requests displace completed work.",
+      "cause": "Uncontrolled scope changes.",
+      "sign": "Delivery dates keep moving.",
+      "impact": "Extended staffing costs.",
+      "action": "Record milestones and a change process.",
+      "fix": "Freeze the current release scope and reschedule changes.",
+      "owner": "Project lead"
+    },
+    "H2": {
+      "short": "Acceptance gap",
+      "title": "Conflicting acceptance tests",
+      "why": "Offline accuracy and performance on a live shift can diverge.",
+      "cause": "Test data and thresholds are unspecified.",
+      "sign": "The supplier reports completion but the client rejects the system.",
+      "impact": "Production acceptance fails.",
+      "action": "Agree on a sample, threshold, reviewer and response time.",
+      "fix": "Run a joint operational test.",
+      "owner": "Both parties"
+    },
+    "H3": {
+      "short": "No upkeep plan",
+      "title": "No owner for maintenance",
+      "why": "New materials can shift performance.",
+      "cause": "Monitoring lacks funding and ownership.",
+      "sign": "Performance is not checked after changes.",
+      "impact": "Undetected degradation undermines trust.",
+      "action": "Assign monitoring and incident handling.",
+      "fix": "Compare with the reference model and plan safe rollback.",
+      "owner": "Operator and supplier"
+    }
+  },
+  "questions": {
+    "result": {
+      "text": "Do both parties agree on an example outcome?",
+      "task": "Document a decision and its desired outcome."
+    },
+    "authority": {
+      "text": "Is the internal lead empowered to coordinate units?",
+      "task": "Record authority."
+    },
+    "time": {
+      "text": "Is time allocated for coordination?",
+      "task": "Agree on weekly availability."
+    },
+    "coverage": {
+      "text": "Does the sample cover the target event?",
+      "task": "Match samples to the event log."
+    },
+    "quality": {
+      "text": "Has a process expert reviewed data quality?",
+      "task": "Review units and timestamps together."
+    },
+    "stream": {
+      "text": "Has a continuous feed been tested?",
+      "task": "Log gaps over one shift."
+    },
+    "place": {
+      "text": "Is the processing location authorized?",
+      "task": "Obtain security confirmation."
+    },
+    "cost": {
+      "text": "Have onsite costs been estimated?",
+      "task": "Budget visits separately."
+    },
+    "voice": {
+      "text": "Have affected staff been consulted?",
+      "task": "Discuss concerns privately."
+    },
+    "backup": {
+      "text": "Is there a backup contact?",
+      "task": "Name an alternate."
+    },
+    "route": {
+      "text": "Is there an escalation path for unanswered requests?",
+      "task": "Set a time and owner for escalation."
+    },
+    "due": {
+      "text": "Are prerequisite deadlines recorded?",
+      "task": "Set a date for each input."
+    },
+    "neutral": {
+      "text": "Has arbitrator independence been reviewed?",
+      "task": "Check possible conflicts."
+    },
+    "expert": {
+      "text": "Does the arbitrator have relevant expertise?",
+      "task": "Review similar evaluations."
+    },
+    "consent": {
+      "text": "Has the arbitrator accepted the role?",
+      "task": "Document consent."
+    },
+    "exit": {
+      "text": "Are termination terms clear to both parties?",
+      "task": "Review exit terms with counsel."
+    },
+    "payment": {
+      "text": "Is early settlement defined?",
+      "task": "Clarify partial payments."
+    },
+    "delivery": {
+      "text": "Does each deliverable have a deadline?",
+      "task": "Set milestone dates."
+    },
+    "accept": {
+      "text": "Is the acceptance test agreed?",
+      "task": "Prepare a shared test."
+    },
+    "reply": {
+      "text": "Is there a review deadline?",
+      "task": "Document response times."
+    }
+  },
+  "research": {
+    "Data quality": "Check calibration before discarding outliers.",
+    "Data labeling": "Measure disagreement between annotators and budget review time.",
+    "Data leakage": "Split by device or time before preprocessing. Are samples from one failure on both sides?",
+    "Class imbalance": "Compare against predicting normal operation and report missed failures.",
+    "Model evaluation": "How should false alarm and missed failure costs affect the threshold?",
+    "Model drift": "Compare errors before and after a material change.",
+    "Explainability": "Can operators verify a warning independently?",
+    "MLOps": "Can the team recover data, code and model versions and roll back?",
+    "Deployment": "Test latency and memory under peak shift conditions.",
+    "Legacy systems": "Trace units and timestamps through the old interface.",
+    "ROI": "Compare savings with data, compute, support and baseline costs.",
+    "PoC to production": "Who funds and approves the transition to a live service?",
+    "Human-in-the-loop": "When can an operator override a prediction and who reviews feedback?",
+    "Model ownership": "Ask counsel about rights to code, weights and modifications after exit.",
+    "Maintenance": "Who pays for relabeling, retraining and release verification?"
+  }
+}

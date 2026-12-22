@@ -1,13 +1,671 @@
 <!doctype html>
-<html lang="fa" dir="rtl">
-  <meta charset="utf-8" /><meta
-    name="viewport"
-    content="width=device-width, initial-scale=1"
-  />
-  <title>اکوسیستم هوش مصنوعی ایران · صنعت</title>
-  <link rel="stylesheet" href="style.css" />
-  <body>
-    <main>در حال بارگذاری…</main>
-    <script type="module" src="app.js"></script>
-  </body>
-</html>
+<html lang="fa" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>آسیب‌شناسی پروژه‌های هوش مصنوعی در صنعت ایران</title><meta name="description" content="نقشه‌ای تعاملی برای شناسایی زودهنگام موانع فنی، انسانی و قراردادی در مسیر توسعه و استقرار هوش مصنوعی در صنایع ایران.">
+<link rel="canonical" href="https://sajzeak.github.io/Iran-AI/"><link rel="alternate" hreflang="en" href="https://sajzeak.github.io/Iran-AI/en.html"><link rel="alternate" hreflang="fa" href="https://sajzeak.github.io/Iran-AI/">
+<meta property="og:title" content="آسیب‌شناسی پروژه‌های هوش مصنوعی در صنعت ایران"><meta property="og:description" content="نقشه‌ای تعاملی برای شناسایی زودهنگام موانع فنی، انسانی و قراردادی در مسیر توسعه و استقرار هوش مصنوعی در صنایع ایران.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://sajzeak.github.io/Iran-AI/"><meta property="og:image" content="https://sajzeak.github.io/Iran-AI/preview.png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="آسیب‌شناسی پروژه‌های هوش مصنوعی در صنعت ایران"><meta name="twitter:description" content="نقشه‌ای تعاملی برای شناسایی زودهنگام موانع فنی، انسانی و قراردادی در مسیر توسعه و استقرار هوش مصنوعی در صنایع ایران."><meta name="twitter:image" content="https://sajzeak.github.io/Iran-AI/preview.png">
+<link rel="icon" href="icons/mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script></head>
+<body><header><div class="bar">
+<a href="#top" class="brand"><img width="40" height="40" alt="" src="icons/mark.svg"> اکوسیستم هوش مصنوعی ایران <small class="version">نسخهٔ ۱</small></a>
+<nav id="menu"><a href="#map">نقشهٔ موانع</a><a href="#causes">روابط علّی</a><a href="#bank">بانک مسائل</a><a href="#check">سنجش آمادگی</a><a href="#about">روش‌شناسی</a></nav>
+<div class="tools"><a id="language" href="en.html" lang="en">EN</a>
+<button id="theme" type="button" title="حالت تاریک" aria-label="حالت تاریک"><img width="20" height="20" alt="" src="icons/moon.svg"></button>
+<button id="print" type="button" title="چاپ صفحه" aria-label="چاپ صفحه"><img width="20" height="20" alt="" src="icons/printer.svg"></button>
+<button id="menuButton" aria-controls="menu" aria-label="فهرست" aria-expanded="false"><img width="20" height="20" alt="" src="icons/menu.svg"></button></div>
+</div></header>
+<main id="top"><div class="hero">
+<h1>آسیب‌شناسی پروژه‌های هوش مصنوعی در صنعت ایران</h1><div class="subtitle" dir="ltr">Mapping AI Project Challenges in Iranian Industries</div>
+<p>نقشه‌ای تعاملی برای شناسایی زودهنگام موانع فنی، انسانی و قراردادی در مسیر توسعه و استقرار هوش مصنوعی در صنایع ایران.</p>
+<div class="stats" aria-label="محتوای ثبت‌شده در راهنما"><a href="#map"><img width="20" height="20" alt="" src="icons/layers.svg"><b>۸</b> حوزهٔ بررسی</a><a href="#bank"><img width="20" height="20" alt="" src="icons/git-fork.svg"><b>۲۵</b> مانع ثبت‌شده</a><a href="#stages"><img width="20" height="20" alt="" src="icons/list.svg"><b>۷</b> مرحلهٔ پروژه</a><a href="#check"><img width="20" height="20" alt="" src="icons/clipboard-check.svg"><b>۲۰</b> پرسش ارزیابی</a></div>
+</div>
+<section id="map"><div class="mapHead"><h2>نقشهٔ موانع</h2>
+<div class="tools interactive">
+<button id="fold"><img width="20" height="20" alt="" src="icons/list.svg"><span>جمع کردن شاخه‌ها</span></button>
+<div class="zoomTools"><button id="out" type="button" title="کوچک‌نمایی" aria-label="کوچک‌نمایی"><img width="20" height="20" alt="" src="icons/minus.svg"></button><button id="resetZoom" title="اندازهٔ اصلی">100%</button><button id="in" type="button" title="بزرگ‌نمایی" aria-label="بزرگ‌نمایی"><img width="20" height="20" alt="" src="icons/plus.svg"></button></div>
+<button id="full" type="button" title="تمام‌صفحه" aria-label="تمام‌صفحه"><img width="20" height="20" alt="" src="icons/maximize-2.svg"></button>
+<button id="svg">SVG</button><button id="png">PNG</button>
+<a class="solid" href="#bank"><img width="20" height="20" alt="" src="icons/search.svg">جست‌وجوی مسائل</a>
+</div></div>
+<p id="guide">برای دیدن علت و راهکار، عنوان یک مانع را انتخاب کنید. با انتخاب نام هر حوزه، شاخهٔ آن باز یا بسته می‌شود.</p>
+<div class="viewport" tabindex="0" role="region" aria-label="نقشهٔ موانع"><svg xmlns="http://www.w3.org/2000/svg" id="fish" role="group" aria-label="نقشهٔ موانع" viewBox="0 0 1349 504" width="1349" height="504" style="--base:1133px" direction="rtl" font-family="Vazir,Tahoma,sans-serif">
+ <title>آسیب‌شناسی پروژه‌های هوش مصنوعی در صنعت ایران</title>
+ <path d="M1337 252H185" stroke="var(--spine,#25475e)" stroke-width="4" stroke-linecap="round"/>
+ <path d="M181 252l15 -10v20z" fill="var(--spine,#25475e)"/>
+ <rect x="6" y="189" width="164" height="126" rx="18" fill="#14334b"/>
+ <g text-anchor="middle" font-weight="700" fill="white" font-size="18"><text x="91" y="230">تأخیر، توقف یا</text><text x="91" y="258">نرسیدن پروژه</text><text x="91" y="286">به نتیجهٔ مطلوب</text></g>
+ <g class="rib" style="--tone:#1764ae" data-topic="A">
+ <path class="to-effect" d="M1081 252H189 M196 245l-10 7 10 7" fill="none" stroke="#1764ae" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M1081 252L1175 38" stroke="#1764ae" stroke-width="3.2"/>
+ <circle cx="1081" cy="252" r="6" fill="white" stroke="#1764ae" stroke-width="3"/>
+ <g class="branch" aria-label="شکاف شناختی و ارتباطی" transform="translate(1072,14)">
+ <rect width="266" height="48" rx="12" fill="#1764ae"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">شکاف شناختی و ارتباطی</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="A1" href="#A1" aria-label="تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه"><title>تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</title>
+ <rect x="1136.5654205607477" y="91.5" width="196.43457943925227" height="36" rx="7" fill="transparent"/>
+ <path d="M1136.5654205607477 125.5H1327" stroke="#1764ae" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1327" cy="125.5" r="3" fill="#1764ae"/>
+ <text x="1325" y="115.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">تفاوت معیار موفقیت</text></a><a data-issue="A2" href="#A2" aria-label="نبود رابط میان تیم فنی و تولید"><title>نبود رابط میان تیم فنی و تولید</title>
+ <rect x="1115.7009345794393" y="139" width="217.29906542056074" height="36" rx="7" fill="transparent"/>
+ <path d="M1115.7009345794393 173H1327" stroke="#1764ae" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1327" cy="173" r="3" fill="#1764ae"/>
+ <text x="1325" y="163" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">نبود رابط میان‌رشته‌ای</text></a><a data-issue="A3" href="#A3" aria-label="انتظار تحویل فوری محصول"><title>انتظار تحویل فوری محصول</title>
+ <rect x="1094.8364485981308" y="186.5" width="238.1635514018692" height="36" rx="7" fill="transparent"/>
+ <path d="M1094.8364485981308 220.5H1327" stroke="#1764ae" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1327" cy="220.5" r="3" fill="#1764ae"/>
+ <text x="1325" y="210.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">انتظار نتیجهٔ فوری</text></a></g></g><g class="rib" style="--tone:#08756c" data-topic="B">
+ <path class="to-effect" d="M795 252H189 M196 245l-10 7 10 7" fill="none" stroke="#08756c" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M795 252L889 38" stroke="#08756c" stroke-width="3.2"/>
+ <circle cx="795" cy="252" r="6" fill="white" stroke="#08756c" stroke-width="3"/>
+ <g class="branch" aria-label="بلوغ و آمادگی سازمانی" transform="translate(786,14)">
+ <rect width="266" height="48" rx="12" fill="#08756c"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">بلوغ و آمادگی سازمانی</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="B1" href="#B1" aria-label="انتخاب راهکار پیش از شناخت مسئله"><title>انتخاب راهکار پیش از شناخت مسئله</title>
+ <rect x="850.5654205607476" y="91.5" width="196.4345794392524" height="36" rx="7" fill="transparent"/>
+ <path d="M850.5654205607476 125.5H1041" stroke="#08756c" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1041" cy="125.5" r="3" fill="#08756c"/>
+ <text x="1039" y="115.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">انتخاب زودهنگام راهکار</text></a><a data-issue="B2" href="#B2" aria-label="نبود مسئول پیگیری در سازمان"><title>نبود مسئول پیگیری در سازمان</title>
+ <rect x="829.7009345794393" y="139" width="217.29906542056074" height="36" rx="7" fill="transparent"/>
+ <path d="M829.7009345794393 173H1041" stroke="#08756c" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1041" cy="173" r="3" fill="#08756c"/>
+ <text x="1039" y="163" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">نبود متولی داخلی</text></a><a data-issue="B3" href="#B3" aria-label="انتشار فراخوان پیش از آماده‌سازی داده‌ها"><title>انتشار فراخوان پیش از آماده‌سازی داده‌ها</title>
+ <rect x="808.8364485981308" y="186.5" width="238.1635514018692" height="36" rx="7" fill="transparent"/>
+ <path d="M808.8364485981308 220.5H1041" stroke="#08756c" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1041" cy="220.5" r="3" fill="#08756c"/>
+ <text x="1039" y="210.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">فراخوان بدون آمادگی</text></a></g></g><g class="rib" style="--tone:#7154af" data-topic="C">
+ <path class="to-effect" d="M509 252H189 M196 245l-10 7 10 7" fill="none" stroke="#7154af" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M509 252L603 38" stroke="#7154af" stroke-width="3.2"/>
+ <circle cx="509" cy="252" r="6" fill="white" stroke="#7154af" stroke-width="3"/>
+ <g class="branch" aria-label="کیفیت و کفایت داده" transform="translate(500,14)">
+ <rect width="266" height="48" rx="12" fill="#7154af"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">کیفیت و کفایت داده</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="C1" href="#C1" aria-label="کمبود نمونه از رخدادهای مهم"><title>کمبود نمونه از رخدادهای مهم</title>
+ <rect x="564.5654205607476" y="91.5" width="196.4345794392524" height="36" rx="7" fill="transparent"/>
+ <path d="M564.5654205607476 125.5H755" stroke="#7154af" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="125.5" r="3" fill="#7154af"/>
+ <text x="753" y="115.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">نمونهٔ ناکافی از خرابی</text></a><a data-issue="C2" href="#C2" aria-label="کیفیت نامعلوم داده‌ها"><title>کیفیت نامعلوم داده‌ها</title>
+ <rect x="543.7009345794393" y="139" width="217.29906542056074" height="36" rx="7" fill="transparent"/>
+ <path d="M543.7009345794393 173H755" stroke="#7154af" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="173" r="3" fill="#7154af"/>
+ <text x="753" y="163" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">خطای حسگر و دادهٔ مفقود</text></a><a data-issue="C3" href="#C3" aria-label="فاصلهٔ زیاد میان ثبت داده‌ها"><title>فاصلهٔ زیاد میان ثبت داده‌ها</title>
+ <rect x="522.8364485981308" y="186.5" width="238.1635514018692" height="36" rx="7" fill="transparent"/>
+ <path d="M522.8364485981308 220.5H755" stroke="#7154af" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="220.5" r="3" fill="#7154af"/>
+ <text x="753" y="210.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">نمونه‌برداری نامتناسب</text></a></g></g><g class="rib" style="--tone:#aa5516" data-topic="D">
+ <path class="to-effect" d="M223 252H189 M196 245l-10 7 10 7" fill="none" stroke="#aa5516" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M223 252L317 38" stroke="#aa5516" stroke-width="3.2"/>
+ <circle cx="223" cy="252" r="6" fill="white" stroke="#aa5516" stroke-width="3"/>
+ <g class="branch" aria-label="زیرساخت و مهندسی داده" transform="translate(214,14)">
+ <rect width="266" height="48" rx="12" fill="#aa5516"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">زیرساخت و مهندسی داده</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="D1" href="#D1" aria-label="نبود راهی برای دریافت داده از دستگاه"><title>نبود راهی برای دریافت داده از دستگاه</title>
+ <rect x="278.56542056074767" y="91.5" width="196.43457943925233" height="36" rx="7" fill="transparent"/>
+ <path d="M278.56542056074767 125.5H469" stroke="#aa5516" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="469" cy="125.5" r="3" fill="#aa5516"/>
+ <text x="467" y="115.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">نبود مسیر استخراج</text></a><a data-issue="D2" href="#D2" aria-label="محدودیت ظرفیت کنترل‌گر صنعتی"><title>محدودیت ظرفیت کنترل‌گر صنعتی</title>
+ <rect x="257.70093457943926" y="139" width="217.29906542056074" height="36" rx="7" fill="transparent"/>
+ <path d="M257.70093457943926 173H469" stroke="#aa5516" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="469" cy="173" r="3" fill="#aa5516"/>
+ <text x="467" y="163" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">محدودیت ظرفیت PLC</text></a><a data-issue="D3" href="#D3" aria-label="قطع شدن جریان داده در زمان بهره‌برداری"><title>قطع شدن جریان داده در زمان بهره‌برداری</title>
+ <rect x="236.83644859813083" y="186.5" width="238.16355140186917" height="36" rx="7" fill="transparent"/>
+ <path d="M236.83644859813083 220.5H469" stroke="#aa5516" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="469" cy="220.5" r="3" fill="#aa5516"/>
+ <text x="467" y="210.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">قطع جریان داده</text></a></g></g><g class="rib" style="--tone:#126e88" data-topic="E">
+ <path class="to-effect" d="M1081 252H189 M196 245l-10 7 10 7" fill="none" stroke="#126e88" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M1081 252L1175 466" stroke="#126e88" stroke-width="3.2"/>
+ <circle cx="1081" cy="252" r="6" fill="white" stroke="#126e88" stroke-width="3"/>
+ <g class="branch" aria-label="امنیت و حکمرانی داده" transform="translate(1072,442)">
+ <rect width="266" height="48" rx="12" fill="#126e88"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">امنیت و حکمرانی داده</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="E1" href="#E1" aria-label="ممنوعیت انتقال داده به خارج از کارخانه"><title>ممنوعیت انتقال داده به خارج از کارخانه</title>
+ <rect x="1150.6214953271028" y="376.5" width="182.37850467289718" height="36" rx="7" fill="transparent"/>
+ <path d="M1150.6214953271028 410.5H1327" stroke="#126e88" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1327" cy="410.5" r="3" fill="#126e88"/>
+ <text x="1325" y="400.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">محدودیت خروج داده</text></a><a data-issue="E2" href="#E2" aria-label="محدودیت دسترسی از راه دور"><title>محدودیت دسترسی از راه دور</title>
+ <rect x="1129.7570093457944" y="329" width="203.24299065420564" height="36" rx="7" fill="transparent"/>
+ <path d="M1129.7570093457944 363H1327" stroke="#126e88" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1327" cy="363" r="3" fill="#126e88"/>
+ <text x="1325" y="353" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">محدودیت کار از راه دور</text></a><a data-issue="E3" href="#E3" aria-label="نامشخص بودن مجوز نصب سامانه"><title>نامشخص بودن مجوز نصب سامانه</title>
+ <rect x="1108.892523364486" y="281.5" width="224.1074766355141" height="36" rx="7" fill="transparent"/>
+ <path d="M1108.892523364486 315.5H1327" stroke="#126e88" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1327" cy="315.5" r="3" fill="#126e88"/>
+ <text x="1325" y="305.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">مجوز نامشخص استقرار</text></a></g></g><g class="rib" style="--tone:#ad425f" data-topic="F">
+ <path class="to-effect" d="M795 252H189 M196 245l-10 7 10 7" fill="none" stroke="#ad425f" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M795 252L889 466" stroke="#ad425f" stroke-width="3.2"/>
+ <circle cx="795" cy="252" r="6" fill="white" stroke="#ad425f" stroke-width="3"/>
+ <g class="branch" aria-label="تضاد منافع و مقاومت سازمانی" transform="translate(786,442)">
+ <rect width="266" height="48" rx="12" fill="#ad425f"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">تضاد منافع و مقاومت سازمانی</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="F1" href="#F1" aria-label="تضاد منافع کارکنان، واحدها و پیمانکاران"><title>تضاد منافع کارکنان، واحدها و پیمانکاران</title>
+ <rect x="864.6214953271028" y="376.5" width="182.37850467289718" height="36" rx="7" fill="transparent"/>
+ <path d="M864.6214953271028 410.5H1041" stroke="#ad425f" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1041" cy="410.5" r="3" fill="#ad425f"/>
+ <text x="1039" y="400.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">تعارض منافع و انگیزه‌ها</text></a><a data-issue="F2" href="#F2" aria-label="وابستگی پروژه به یک نفر"><title>وابستگی پروژه به یک نفر</title>
+ <rect x="843.7570093457944" y="329" width="203.24299065420564" height="36" rx="7" fill="transparent"/>
+ <path d="M843.7570093457944 363H1041" stroke="#ad425f" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1041" cy="363" r="3" fill="#ad425f"/>
+ <text x="1039" y="353" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">وابستگی به یک نفر</text></a><a data-issue="F3" href="#F3" aria-label="فاصله میان حمایت مدیریت و همکاری عملی"><title>فاصله میان حمایت مدیریت و همکاری عملی</title>
+ <rect x="822.892523364486" y="281.5" width="224.107476635514" height="36" rx="7" fill="transparent"/>
+ <path d="M822.892523364486 315.5H1041" stroke="#ad425f" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="1041" cy="315.5" r="3" fill="#ad425f"/>
+ <text x="1039" y="305.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">حمایت بدون تخصیص وقت</text></a></g></g><g class="rib" style="--tone:#5b55ac" data-topic="G">
+ <path class="to-effect" d="M509 252H189 M196 245l-10 7 10 7" fill="none" stroke="#5b55ac" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M509 252L603 466" stroke="#5b55ac" stroke-width="3.2"/>
+ <circle cx="509" cy="252" r="6" fill="white" stroke="#5b55ac" stroke-width="3"/>
+ <g class="branch" aria-label="ریسک‌های حقوقی و قراردادی" transform="translate(500,442)">
+ <rect width="266" height="48" rx="12" fill="#5b55ac"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">ریسک‌های حقوقی و قراردادی</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="G1" href="#G1" aria-label="عدم توازن قدرت و تعهدات در قرارداد"><title>عدم توازن قدرت و تعهدات در قرارداد</title>
+ <rect x="582.7943925233644" y="386" width="178.20560747663558" height="36" rx="7" fill="transparent"/>
+ <path d="M582.7943925233644 420H755" stroke="#5b55ac" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="420" r="3" fill="#5b55ac"/>
+ <text x="753" y="410" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">عدم توازن تعهدات</text></a><a data-issue="G2" href="#G2" aria-label="وابستگی داور به یکی از طرفین"><title>وابستگی داور به یکی از طرفین</title>
+ <rect x="566.1028037383178" y="348" width="194.8971962616822" height="36" rx="7" fill="transparent"/>
+ <path d="M566.1028037383178 382H755" stroke="#5b55ac" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="382" r="3" fill="#5b55ac"/>
+ <text x="753" y="372" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">نبود استقلال داور</text></a><a data-issue="G3" href="#G3" aria-label="نامشخص بودن نقش معرف در حل اختلاف"><title>نامشخص بودن نقش معرف در حل اختلاف</title>
+ <rect x="549.411214953271" y="310" width="211.58878504672896" height="36" rx="7" fill="transparent"/>
+ <path d="M549.411214953271 344H755" stroke="#5b55ac" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="344" r="3" fill="#5b55ac"/>
+ <text x="753" y="334" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">ابهام در نقش واسطه</text></a><a data-issue="G4" href="#G4" aria-label="ابهام در شرایط پایان همکاری"><title>ابهام در شرایط پایان همکاری</title>
+ <rect x="532.7196261682243" y="272" width="228.2803738317757" height="36" rx="7" fill="transparent"/>
+ <path d="M532.7196261682243 306H755" stroke="#5b55ac" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="755" cy="306" r="3" fill="#5b55ac"/>
+ <text x="753" y="296" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">ابهام در شرایط فسخ</text></a></g></g><g class="rib" style="--tone:#387133" data-topic="H">
+ <path class="to-effect" d="M223 252H189 M196 245l-10 7 10 7" fill="none" stroke="#387133" stroke-width="5" opacity="0"/>
+ <path class="bone" d="M223 252L317 466" stroke="#387133" stroke-width="3.2"/>
+ <circle cx="223" cy="252" r="6" fill="white" stroke="#387133" stroke-width="3"/>
+ <g class="branch" aria-label="مدیریت چرخهٔ عمر پروژه" transform="translate(214,442)">
+ <rect width="266" height="48" rx="12" fill="#387133"/>
+ <text x="146" y="30" font-size="17.5" font-weight="700" text-anchor="middle" fill="white">مدیریت چرخهٔ عمر پروژه</text>
+ <path d="M13 24h12" stroke="white" stroke-width="2"/><path class="plus" d="M19 18v12" stroke="white" stroke-width="2" opacity="0"/></g>
+ <g class="twigs"><a data-issue="H1" href="#H1" aria-label="نامشخص بودن موعد تحویل هر مرحله"><title>نامشخص بودن موعد تحویل هر مرحله</title>
+ <rect x="292.6214953271028" y="376.5" width="182.37850467289718" height="36" rx="7" fill="transparent"/>
+ <path d="M292.6214953271028 410.5H469" stroke="#387133" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="469" cy="410.5" r="3" fill="#387133"/>
+ <text x="467" y="400.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">موعد نامشخص تحویل</text></a><a data-issue="H2" href="#H2" aria-label="اختلاف بر سر معیار پذیرش محصول"><title>اختلاف بر سر معیار پذیرش محصول</title>
+ <rect x="271.7570093457944" y="329" width="203.24299065420558" height="36" rx="7" fill="transparent"/>
+ <path d="M271.7570093457944 363H469" stroke="#387133" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="469" cy="363" r="3" fill="#387133"/>
+ <text x="467" y="353" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">اختلاف بر سر پذیرش</text></a><a data-issue="H3" href="#H3" aria-label="نامشخص بودن مسئول نگهداری سامانه"><title>نامشخص بودن مسئول نگهداری سامانه</title>
+ <rect x="250.89252336448598" y="281.5" width="224.10747663551402" height="36" rx="7" fill="transparent"/>
+ <path d="M250.89252336448598 315.5H469" stroke="#387133" stroke-opacity=".47" stroke-width="1.6"/>
+ <circle cx="469" cy="315.5" r="3" fill="#387133"/>
+ <text x="467" y="305.5" font-size="17" font-weight="550" fill="var(--ink,#14334b)" text-anchor="start">ابهام در نگهداری</text></a></g></g></svg></div>
+<div id="tree"><details style="--tone:#1764ae"><summary>شکاف شناختی و ارتباطی</summary><div class="links"><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a></div></details><details style="--tone:#08756c"><summary>بلوغ و آمادگی سازمانی</summary><div class="links"><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a></div></details><details style="--tone:#7154af"><summary>کیفیت و کفایت داده</summary><div class="links"><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a><a href="#C3" data-issue="C3">فاصلهٔ زیاد میان ثبت داده‌ها</a></div></details><details style="--tone:#aa5516"><summary>زیرساخت و مهندسی داده</summary><div class="links"><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a><a href="#D2" data-issue="D2">محدودیت ظرفیت کنترل‌گر صنعتی</a><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></div></details><details style="--tone:#126e88"><summary>امنیت و حکمرانی داده</summary><div class="links"><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a><a href="#E2" data-issue="E2">محدودیت دسترسی از راه دور</a><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a></div></details><details style="--tone:#ad425f"><summary>تضاد منافع و مقاومت سازمانی</summary><div class="links"><a href="#F1" data-issue="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</a><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a></div></details><details style="--tone:#5b55ac"><summary>ریسک‌های حقوقی و قراردادی</summary><div class="links"><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a><a href="#G3" data-issue="G3">نامشخص بودن نقش معرف در حل اختلاف</a><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a></div></details><details style="--tone:#387133"><summary>مدیریت چرخهٔ عمر پروژه</summary><div class="links"><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></div></details></div>
+<div class="mapFoot"><a href="#causes"><img width="20" height="20" alt="" src="icons/share-2.svg">روابط علّی</a><a href="#stages"><img width="20" height="20" alt="" src="icons/list.svg">چرخهٔ عمر پروژه</a><a href="#check"><img width="20" height="20" alt="" src="icons/clipboard-check.svg">سنجش آمادگی</a></div>
+</section>
+<section id="scope"><h2>سه سطح بررسی اکوسیستم هوش مصنوعی ایران</h2>
+<div class="grid"><details><summary>سطح کلان <small>در دست توسعه</small></summary><p>این محورها به شواهد مستقل نیاز دارند و در شمار موانع ثبت‌شده نیستند.</p><ul><li>تحریم‌های فناوری</li><li>دسترسی به زیرساخت پردازشی و GPU</li><li>مهاجرت نیروی متخصص</li><li>دسترسی به سرویس‌های بین‌المللی</li><li>سرمایه‌گذاری خطرپذیر</li><li>سیاست‌گذاری و حکمرانی</li><li>اقتصاد توسعهٔ مدل‌ها</li></ul></details>
+<div><h3>سازمانی</h3><p>شکاف شناختی و ارتباطی، بلوغ و آمادگی سازمانی، تضاد منافع و مقاومت سازمانی</p><a href="#bank" data-filter="org">مرور مسائل این سطح</a></div><div><h3>اجرایی</h3><p>کیفیت و کفایت داده، زیرساخت و مهندسی داده، امنیت و حکمرانی داده، ریسک‌های حقوقی و قراردادی، مدیریت چرخهٔ عمر پروژه</p><a href="#bank" data-filter="exec">مرور مسائل این سطح</a></div></div></section>
+<section id="causes"><h2>نقشهٔ روابط علّی</h2><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p>
+<div class="chain"><a href="#B2" data-issue="B2">نبود متولی داخلی</a><a href="#B1" data-issue="B1">انتخاب زودهنگام راهکار</a><a href="#A1" data-issue="A1">تفاوت معیار موفقیت</a><a href="#A3" data-issue="A3">انتظار نتیجهٔ فوری</a><a href="#G1" data-issue="G1">عدم توازن تعهدات</a><a href="#H1" data-issue="H1">موعد نامشخص تحویل</a><a href="#H2" data-issue="H2">اختلاف بر سر پذیرش</a></div>
+<div class="interactive"><label>مسئلهٔ مورد بررسی <select id="focus"><option value="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</option><option value="A2">نبود رابط میان تیم فنی و تولید</option><option value="A3">انتظار تحویل فوری محصول</option><option value="B1">انتخاب راهکار پیش از شناخت مسئله</option><option value="B2">نبود مسئول پیگیری در سازمان</option><option value="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</option><option value="C1">کمبود نمونه از رخدادهای مهم</option><option value="C2">کیفیت نامعلوم داده‌ها</option><option value="C3">فاصلهٔ زیاد میان ثبت داده‌ها</option><option value="D1">نبود راهی برای دریافت داده از دستگاه</option><option value="D2">محدودیت ظرفیت کنترل‌گر صنعتی</option><option value="D3">قطع شدن جریان داده در زمان بهره‌برداری</option><option value="E1">ممنوعیت انتقال داده به خارج از کارخانه</option><option value="E2">محدودیت دسترسی از راه دور</option><option value="E3">نامشخص بودن مجوز نصب سامانه</option><option value="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</option><option value="F2">وابستگی پروژه به یک نفر</option><option value="F3">فاصله میان حمایت مدیریت و همکاری عملی</option><option value="G1">عدم توازن قدرت و تعهدات در قرارداد</option><option value="G2">وابستگی داور به یکی از طرفین</option><option value="G3">نامشخص بودن نقش معرف در حل اختلاف</option><option value="G4">ابهام در شرایط پایان همکاری</option><option value="H1">نامشخص بودن موعد تحویل هر مرحله</option><option value="H2">اختلاف بر سر معیار پذیرش محصول</option><option value="H3">نامشخص بودن مسئول نگهداری سامانه</option></select></label><div id="relations"></div></div>
+</section>
+<section id="stages"><h2>چرخهٔ عمر پروژه</h2><p>هر مانع در نخستین مرحله‌ای آمده است که پیشنهاد می‌کنیم آن را بررسی کنید. ممکن است پیامد آن را در مراحل بعد ببینید.</p>
+<div class="timeline"><details><summary><b>۱</b> تعریف نیاز</summary><div class="links"><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a><a href="#F1" data-issue="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</a></div></details><details><summary><b>۲</b> امکان‌سنجی</summary><div class="links"><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a><a href="#C3" data-issue="C3">فاصلهٔ زیاد میان ثبت داده‌ها</a><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a><a href="#D2" data-issue="D2">محدودیت ظرفیت کنترل‌گر صنعتی</a><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a></div></details><details><summary><b>۳</b> همکاری آزمایشی</summary><div class="links"><a href="#E2" data-issue="E2">محدودیت دسترسی از راه دور</a><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a></div></details><details><summary><b>۴</b> قرارداد</summary><div class="links"><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a><a href="#G3" data-issue="G3">نامشخص بودن نقش معرف در حل اختلاف</a><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></details><details><summary><b>۵</b> توسعه</summary><div class="links"><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></div></details><details><summary><b>۶</b> استقرار</summary><div class="links"><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a></div></details><details><summary><b>۷</b> تحویل و نگهداری</summary><div class="links"><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></div></details></div></section>
+<section id="bank"><h2>بانک مسائل</h2>
+<div class="filters interactive"><label class="search"><img width="20" height="20" alt="" src="icons/search.svg"><input type="search" aria-label="بانک مسائل" placeholder="مثلاً دیتا، ددلاین یا PLC"></label>
+<select id="level" aria-label="همهٔ سطوح"><option value="">همهٔ سطوح</option><option value="org">سازمانی</option><option value="exec">اجرایی</option></select>
+<select id="topic" aria-label="همهٔ حوزه‌ها"><option value="">همهٔ حوزه‌ها</option><option value="A">شکاف شناختی و ارتباطی</option><option value="B">بلوغ و آمادگی سازمانی</option><option value="C">کیفیت و کفایت داده</option><option value="D">زیرساخت و مهندسی داده</option><option value="E">امنیت و حکمرانی داده</option><option value="F">تضاد منافع و مقاومت سازمانی</option><option value="G">ریسک‌های حقوقی و قراردادی</option><option value="H">مدیریت چرخهٔ عمر پروژه</option></select>
+<select id="stage" aria-label="مرحلهٔ بررسی"><option value="">مرحلهٔ بررسی</option><option value="1">تعریف نیاز</option><option value="2">امکان‌سنجی</option><option value="3">همکاری آزمایشی</option><option value="4">قرارداد</option><option value="5">توسعه</option><option value="6">استقرار</option><option value="7">تحویل و نگهداری</option></select>
+<button id="clear">پاک‌کردن</button></div>
+<p id="status" role="status"></p><div id="records"><article id="A1" data-level="org" data-topic="A" data-stage="1" data-keywords="Explainability هدف شکاف ذهنی دنیای ذهنی معیار موفقیت alignment تفاوت مدل ذهنی تفاوت معیار موفقیت A1" style="--tone:#1764ae">
+ <small><bdi>A1</bdi> · سازمانی · شکاف شناختی و ارتباطی</small>
+ <h3><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a></h3>
+ <div class="body"><p>دقت مدل فقط بخشی از مسئله است. اگر هشدار آن‌قدر دیر برسد که فرصت تعمیر نباشد، حتی پیش‌بینی درست هم زمان توقف خط را کم نمی‌کند.</p>
+ <p><b>نخستین فرصت بررسی</b> — تعریف نیاز<br><b>زمان احتمالی بروز اثر</b> — استقرار، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مدیر کاهش توقف خط را می‌خواهد و مجری فقط دقت مدل را گزارش می‌کند.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>طرفین پیش از انتخاب معیار، دربارهٔ تصمیمی که مدل باید تغییر دهد گفت‌وگو نکرده‌اند.</p><div class="links"><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a></div></div>
+ <div><b>مانع</b><p>تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</p></div>
+ <div><b>پیامد احتمالی</b><p>مدل ممکن است آزمون فنی را بگذراند و توقف خط تغییری نکند.</p><div class="links"><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></div></div>
+
+ <table><caption>دو نگاه به یک پروژهٔ فرضی</caption><thead><tr><th>برداشت احتمالی کارفرما</th><th>پرسش تیم فنی</th></tr></thead><tbody><tr><td>داده داریم.</td><td>چه بخشی از داده قابل دریافت و برای این تصمیم قابل استفاده است؟</td></tr><tr><td>مدل باید همیشه درست جواب بدهد.</td><td>مدل خطا می‌کند. در چه شرایطی تصمیم را به انسان می‌سپاریم؟</td></tr><tr><td>نمونهٔ اولیه آماده است.</td><td>آیا اتصال، امنیت و پشتیبانی در محیط واقعی آزموده شده‌اند؟</td></tr><tr><td>سه ماه برای پروژه کافی است.</td><td>آماده‌سازی داده واقعاً چقدر زمان می‌برد؟</td></tr><tr><td>دقت ۹۵ درصد عالی است.</td><td>هزینهٔ هشدار اشتباه و از دست دادن یک خرابی چقدر است؟</td></tr><tr><td>پروژه تحویل داده شد.</td><td>بعد از تغییر خط تولید چه کسی افت عملکرد را تشخیص می‌دهد؟</td></tr></tbody></table>
+ <h4>پیشگیری</h4><p>تصمیمی را که خروجی مدل باید تغییر دهد با یک مثال واقعی ثبت کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>نتیجهٔ یک شیفت را با معیار عملیاتی دوباره بسنجید و معیار پذیرش را بازنویسی کنید.</p>
+ <b>مسئول پیشنهادی</b> — مدیر تولید و مجری
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>آیا اپراتور می‌تواند علت هشدار را با یک مشاهدهٔ مستقل بررسی کند؟ یک هشدار واقعی را همراه او مرور کنید.</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="A2" data-level="org" data-topic="A" data-stage="1" data-keywords="Data labeling رابط دانش دامنه domain expert نبود رابط میان‌رشته‌ای A2" style="--tone:#1764ae">
+ <small><bdi>A2</bdi> · سازمانی · شکاف شناختی و ارتباطی</small>
+ <h3><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a></h3>
+ <div class="body"><p>توقف دستگاه هنگام تعویض شیفت ممکن است در داده‌ها شبیه خرابی باشد. کسی که فرایند تولید را می‌شناسد می‌تواند این تفاوت را برای تیم مدل‌سازی توضیح دهد.</p>
+ <p><b>نخستین فرصت بررسی</b> — تعریف نیاز<br><b>زمان احتمالی بروز اثر</b> — امکان‌سنجی، توسعه</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>تیم نرم‌افزار معنای رخدادهای خط را نمی‌داند و اپراتور محدودیت مدل را نمی‌شناسد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>کارشناس فرایند در جلسات طراحی داده حضور ندارد.</p><div class="links"><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a></div></div>
+ <div><b>مانع</b><p>نبود رابط میان تیم فنی و تولید</p></div>
+ <div><b>پیامد احتمالی</b><p>توقف برنامه‌ریزی‌شده ممکن است خرابی برچسب بخورد.</p><div class="links"><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a><a href="#C3" data-issue="C3">فاصلهٔ زیاد میان ثبت داده‌ها</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>متخصص فرایند آشنا با هوش مصنوعی را در طراحی و بازبینی شریک کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>نمونه‌های محل اختلاف را با اپراتور بازبینی و فرهنگ رخدادها را اصلاح کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>دو متخصص مستقل خرابی را چگونه تعریف می‌کنند؟ زمان بازبینی اختلاف‌ها را در هزینهٔ هر نمونه حساب کنید.</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="A3" data-level="org" data-topic="A" data-stage="1" data-keywords="PoC to production زمان‌بندی نمونه اولیه ددلاین deadline انتظار نتیجهٔ فوری A3" style="--tone:#1764ae">
+ <small><bdi>A3</bdi> · سازمانی · شکاف شناختی و ارتباطی</small>
+ <h3><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a></h3>
+ <div class="body"><p>تا نمونهٔ واقعی بررسی نشود، تیم نمی‌داند چه مقدار زمان برای اصلاح یا گردآوری داده لازم دارد. در این شرایط، برآورد اولیه به‌سادگی به تعهدی غیرواقعی تبدیل می‌شود.</p>
+ <p><b>نخستین فرصت بررسی</b> — تعریف نیاز<br><b>زمان احتمالی بروز اثر</b> — قرارداد، استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>پیش از دیدن نمونه داده، موعد محصول نهایی تعیین می‌شود.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>زمان نمایش نمونه به‌عنوان زمان آماده شدن محصول در نظر گرفته می‌شود.</p><div class="links"><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a></div></div>
+ <div><b>مانع</b><p>انتظار تحویل فوری محصول</p></div>
+ <div><b>پیامد احتمالی</b><p>آزمون ایمنی یا اعتبارسنجی در محیط واقعی ممکن است حذف شود.</p><div class="links"><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>زمان بررسی داده و ساخت نمونه را از موعد محصول جدا کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>برنامه را به دو تحویل آزمایشی و عملیاتی با معیارهای جدا تقسیم کنید.</p>
+ <b>مسئول پیشنهادی</b> — مدیر پروژه
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>کدام بودجه، مجوز و مسئول برای عبور از نمونهٔ آزمایشی به سرویس پایدار لازم است؟</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="B1" data-level="org" data-topic="B" data-stage="1" data-keywords="ROI حل مسئله ارزش ROI انتخاب زودهنگام راهکار B1" style="--tone:#08756c">
+ <small><bdi>B1</bdi> · سازمانی · بلوغ و آمادگی سازمانی</small>
+ <h3><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a></h3>
+ <div class="body"><p>گاهی تنظیم یک حسگر مشکل را برطرف می‌کند. اگر از ابتدا ساخت مدل شرط پروژه باشد، تیم ممکن است چنین گزینه‌ای را بررسی نکند.</p>
+ <p><b>نخستین فرصت بررسی</b> — تعریف نیاز<br><b>زمان احتمالی بروز اثر</b> — امکان‌سنجی، استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>فراخوان ساخت مدل پیش از بررسی علت مشکل آماده شده است.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>بودجه برای خرید فناوری تعریف شده و هزینهٔ مسئلهٔ فعلی اندازه‌گیری نشده است.</p><div class="links"><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a></div></div>
+ <div><b>مانع</b><p>انتخاب راهکار پیش از شناخت مسئله</p></div>
+ <div><b>پیامد احتمالی</b><p>سازمان ممکن است برای کاری ساده سامانه‌ای پرهزینه بسازد.</p><div class="links"><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>راهکار ساده‌تر و وضعیت فعلی را با گزینه هوش مصنوعی مقایسه کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>راهکار موجود و مدل را روی نمونهٔ مشترک با هزینهٔ یکسان مقایسه کنید.</p>
+ <b>مسئول پیشنهادی</b> — تیم داخلی کارفرما
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>پس از کسر هزینهٔ جمع‌آوری داده، پردازش و نگهداری، صرفه‌جویی نسبت به راهکار ساده‌تر چقدر است؟</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="B2" data-level="org" data-topic="B" data-stage="1" data-keywords=" تیم داخلی بسترسازی مالک پروژه project sponsor نبود متولی داخلی B2" style="--tone:#08756c">
+ <small><bdi>B2</bdi> · سازمانی · بلوغ و آمادگی سازمانی</small>
+ <h3><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a></h3>
+ <div class="body"><p>واحدهای تولید، فناوری و امنیت هرکدام بخشی از اختیار را دارند. اگر کسی مسئول هماهنگی نباشد، یک درخواست ساده ممکن است میان آن‌ها معطل بماند.</p>
+ <p><b>نخستین فرصت بررسی</b> — تعریف نیاز<br><b>زمان احتمالی بروز اثر</b> — امکان‌سنجی، همکاری آزمایشی، توسعه</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>کسی مسئول هماهنگی تولید، فناوری و امنیت نیست.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>مسئولیت هماهنگی میان واحدها تقسیم شده و اختیار تصمیم نهایی روشن نیست.</p><div class="links"></div></div>
+ <div><b>مانع</b><p>نبود مسئول پیگیری در سازمان</p></div>
+ <div><b>پیامد احتمالی</b><p>درخواست دسترسی معطل می‌ماند و زمان آزمایش کوتاه می‌شود.</p><div class="links"><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>یک مسئول دارای اختیار با زمان مشخص برای پیگیری تعیین کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>مدیر سازمان یک متولی و جانشین معرفی کند و درخواست‌های باز را به آنان بسپارد.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="B3" data-level="org" data-topic="B" data-stage="2" data-keywords=" مناقصه نمونه دیتا RFP فراخوان بدون آمادگی B3" style="--tone:#08756c">
+ <small><bdi>B3</bdi> · سازمانی · بلوغ و آمادگی سازمانی</small>
+ <h3><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a></h3>
+ <div class="body"><p>وقتی مجریان به نمونهٔ داده دسترسی ندارند، هزینه و زمان را با فرض‌های متفاوتی تخمین می‌زنند. در نتیجه مقایسهٔ پیشنهادها دشوار می‌شود.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — همکاری آزمایشی، قرارداد</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مجری باید پس از انتخاب تازه منابع داده را پیدا کند.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>انتخاب پیمانکار پیش از بررسی داده و مجوزها آغاز می‌شود.</p><div class="links"><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a></div></div>
+ <div><b>مانع</b><p>انتشار فراخوان پیش از آماده‌سازی داده‌ها</p></div>
+ <div><b>پیامد احتمالی</b><p>پیشنهادهای مالی قابل مقایسه نیستند و دامنهٔ کار تغییر می‌کند.</p><div class="links"><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>پیش از فراخوان، فهرست منابع و نمونه قابل استفاده آماده کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>با رعایت ضوابط فراخوان، مشخصات داده را برای همه روشن و برآوردها را بازبینی کنید.</p>
+ <b>مسئول پیشنهادی</b> — تیم داخلی کارفرما
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="C1" data-level="exec" data-topic="C" data-stage="2" data-keywords="Class imbalance دیتا کمیت داده داده تاریخی عدم توازن کلاس‌ها class imbalance کمبود داده تاریخی نمونه خرابی نمونهٔ ناکافی از خرابی C1" style="--tone:#7154af">
+ <small><bdi>C1</bdi> · اجرایی · کیفیت و کفایت داده</small>
+ <h3><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a></h3>
+ <div class="body"><p>ممکن است دستگاه ماه‌ها در وضعیت عادی کار کند. در این صورت هزاران ساعت داده هم برای سنجش توان مدل در تشخیص خرابی کافی نیست.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — توسعه، استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>داده فراوان است ولی نمونه کافی از خرابی یا شرایط متفاوت تولید وجود ندارد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>دورهٔ ثبت کوتاه است یا فقط دادهٔ کارکرد عادی نگهداری شده است.</p><div class="links"><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a></div></div>
+ <div><b>مانع</b><p>کمبود نمونه از رخدادهای مهم</p></div>
+ <div><b>پیامد احتمالی</b><p>مدل می‌تواند با از دست دادن بیشتر خرابی‌ها همچنان دقت کلی بالایی نشان دهد.</p><div class="links"><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>پوشش رخدادهای مهم را به تفکیک دوره و شیفت بررسی کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>نمونه‌های خرابی را با گزارش تعمیرات تطبیق دهید و محدودهٔ کاربرد مدل را محدود کنید.</p>
+ <b>مسئول پیشنهادی</b> — تحلیلگر داده و نمایندهٔ تولید
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>آیا مدلی که همیشه وضعیت عادی را پیش‌بینی می‌کند هم دقت بالایی دارد؟ تعداد خرابی‌های از دست رفته را جدا گزارش کنید.</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="C2" data-level="exec" data-topic="C" data-stage="2" data-keywords="Data quality Data leakage دیتا داده گمشده داده پرت کیفیت داده sensor missing values خطای حسگر و دادهٔ مفقود C2" style="--tone:#7154af">
+ <small><bdi>C2</bdi> · اجرایی · کیفیت و کفایت داده</small>
+ <h3><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a></h3>
+ <div class="body"><p>اگر ساعت دو حسگر هماهنگ نباشد، رویدادی که بعد از خرابی ثبت شده ممکن است به اشتباه نشانه‌ای برای پیش‌بینی آن تلقی شود.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — توسعه، استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>زمان ثبت حسگرها هم‌خوان نیست یا بخشی از مقادیر گم شده است.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>حسگر کالیبره نشده یا زمان‌سنج تجهیزات با هم اختلاف دارد.</p><div class="links"><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></div></div>
+ <div><b>مانع</b><p>کیفیت نامعلوم داده‌ها</p></div>
+ <div><b>پیامد احتمالی</b><p>رابطه‌ای کاذب بین یک سیگنال و خرابی به وجود می‌آید.</p><div class="links"><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>نمونه واقعی را از نظر زمان، واحد و مقادیر مفقود بررسی کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>بازهٔ معیوب را علامت بزنید و مدل را پس از اصلاح زمان‌ها دوباره ارزیابی کنید.</p>
+ <b>مسئول پیشنهادی</b> — مهندس داده
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>آیا مقدار غیرعادی نشانهٔ خرابی است یا خطای ابزار؟ پیش از حذف آن، گزارش کالیبراسیون و تعمیرات را بررسی کنید.</p><p>آیا داده‌های یک خرابی در هر دو مجموعه قرار گرفته‌اند؟ پیش از پیش‌پردازش، مجموعه‌ها را بر اساس زمان یا دستگاه جدا کنید.</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="C3" data-level="exec" data-topic="C" data-stage="2" data-keywords=" نرخ ثبت دیتا sampling نمونه‌برداری نامتناسب C3" style="--tone:#7154af">
+ <small><bdi>C3</bdi> · اجرایی · کیفیت و کفایت داده</small>
+ <h3><a href="#C3" data-issue="C3">فاصلهٔ زیاد میان ثبت داده‌ها</a></h3>
+ <div class="body"><p>اگر دمای دستگاه فقط چند ثانیه بالا برود و حسگر هر دقیقه یک عدد ذخیره کند، ممکن است هیچ اثری از این تغییر در داده باقی نماند.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — توسعه</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>ثبت ساعتی، رخداد چندثانیه‌ای را نشان نمی‌دهد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>نرخ ثبت بر اساس ظرفیت ذخیره‌سازی و بدون در نظر گرفتن طول رخداد انتخاب شده است.</p><div class="links"><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a><a href="#D2" data-issue="D2">محدودیت ظرفیت کنترل‌گر صنعتی</a></div></div>
+ <div><b>مانع</b><p>فاصلهٔ زیاد میان ثبت داده‌ها</p></div>
+ <div><b>پیامد احتمالی</b><p>الگوی کوتاه پیش از خرابی از دست می‌رود.</p><div class="links"><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>فاصله ثبت را با طول رخداد هدف مقایسه کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>در یک بازهٔ مجاز با نرخ بالاتر نمونه بگیرید و پوشش رخدادها را مقایسه کنید.</p>
+ <b>مسئول پیشنهادی</b> — متخصص فرایند
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="D1" data-level="exec" data-topic="D" data-stage="2" data-keywords="Legacy systems استخراج دیتا تجهیزات قدیمی پایپ‌لاین ETL legacy نبود مسیر استخراج D1" style="--tone:#aa5516">
+ <small><bdi>D1</bdi> · اجرایی · زیرساخت و مهندسی داده</small>
+ <h3><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a></h3>
+ <div class="body"><p>نمایش مقدار فعلی روی دستگاه تضمین نمی‌کند که مقادیر قبلی ذخیره شده‌اند یا تیم بتواند آن‌ها را برای تحلیل دریافت کند.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — همکاری آزمایشی، توسعه</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مقدار روی دستگاه دیده می‌شود ولی سابقه قابل دریافت نیست.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>نمایشگر محلی داده را نشان می‌دهد اما رابط خروجی مستند نشده است.</p><div class="links"><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a></div></div>
+ <div><b>مانع</b><p>نبود راهی برای دریافت داده از دستگاه</p></div>
+ <div><b>پیامد احتمالی</b><p>دادهٔ لازم برای آزمون یا آموزش به تیم نمی‌رسد.</p><div class="links"><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>مسیر انتقال از تجهیز تا محل ذخیره را با تیم اتوماسیون بررسی کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>با تأیید واحد تجهیزات، خروجی مجاز یک دستگاه را تا مقصد آزمایش کنید.</p>
+ <b>مسئول پیشنهادی</b> — تیم اتوماسیون صنعتی
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>آیا رابط دستگاه قدیمی واحد و زمان ثبت را درست منتقل می‌کند؟ یک نمونه را از مبدأ تا مقصد دنبال کنید.</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="D2" data-level="exec" data-topic="D" data-stage="2" data-keywords=" کنترلگر پی ال سی ثبت داده PLC محدودیت ظرفیت PLC D2" style="--tone:#aa5516">
+ <small><bdi>D2</bdi> · اجرایی · زیرساخت و مهندسی داده</small>
+ <h3><a href="#D2" data-issue="D2">محدودیت ظرفیت کنترل‌گر صنعتی</a></h3>
+ <div class="body"><p>کنترل‌گر دستگاه باید فرمان‌های تولید را به‌موقع اجرا کند. اگر ثبت مکرر داده منابع لازم برای این کار را مصرف کند، شاید لازم باشد داده‌ها با تجهیز جداگانه‌ای ثبت شوند.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — همکاری آزمایشی، استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مشخص نیست کنترل‌گر منطقی برنامه‌پذیر (PLC) چه مقدار ظرفیت آزاد برای ثبت داده دارد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>پردازش کنترلی و ثبت تاریخچه از حافظه یا زمان پردازش مشترک استفاده می‌کنند.</p><div class="links"></div></div>
+ <div><b>مانع</b><p>محدودیت ظرفیت کنترل‌گر صنعتی</p></div>
+ <div><b>پیامد احتمالی</b><p>ثبت پیوسته با نرخ مورد نظر ممکن نیست.</p><div class="links"><a href="#C3" data-issue="C3">فاصلهٔ زیاد میان ثبت داده‌ها</a><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>ارزیابی ظرفیت و گزینه‌های ثبت مستقل را به مسئول تجهیزات بسپارید.</p>
+ <h4>اقدام اصلاحی</h4><p>با نظر مسئول تجهیزات راهکار ثبت جداگانه را در محیط آزمایشی بسنجید.</p>
+ <b>مسئول پیشنهادی</b> — تیم اتوماسیون صنعتی
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="D3" data-level="exec" data-topic="D" data-stage="5" data-keywords=" پایپ‌لاین پایپلاین دیتا خط لوله داده جریان دیتا pipeline data pipeline قطع جریان داده D3" style="--tone:#aa5516">
+ <small><bdi>D3</bdi> · اجرایی · زیرساخت و مهندسی داده</small>
+ <h3><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></h3>
+ <div class="body"><p>فایل نمونه برای آزمایش اولیه کافی است. سامانهٔ هشدار در کارخانه برای هر پیش‌بینی به دادهٔ تازه نیاز دارد و با قطع جریان داده ممکن است از تغییر وضعیت دستگاه بی‌خبر بماند.</p>
+ <p><b>نخستین فرصت بررسی</b> — توسعه<br><b>زمان احتمالی بروز اثر</b> — استقرار، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>دریافت فایل نمونه موفق بوده ولی دریافت منظم قطع می‌شود.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>انتقال به یک اتصال ناپایدار یا خروجی دستی وابسته است.</p><div class="links"><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a><a href="#D2" data-issue="D2">محدودیت ظرفیت کنترل‌گر صنعتی</a></div></div>
+ <div><b>مانع</b><p>قطع شدن جریان داده در زمان بهره‌برداری</p></div>
+ <div><b>پیامد احتمالی</b><p>هشدار با دادهٔ قدیمی صادر می‌شود یا به‌موقع نمی‌رسد.</p><div class="links"><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>وقفه‌ها را ثبت و مسئول پیگیری قطع جریان را مشخص کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>هنگام کهنگی داده، هشدار مدل را نامعتبر اعلام و مسیر جایگزین مصوب را فعال کنید.</p>
+ <b>مسئول پیشنهادی</b> — مهندس داده
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="E1" data-level="exec" data-topic="E" data-stage="2" data-keywords=" امنیت دیتا محرمانگی دسترسی data security محدودیت خروج داده E1" style="--tone:#126e88">
+ <small><bdi>E1</bdi> · اجرایی · امنیت و حکمرانی داده</small>
+ <h3><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a></h3>
+ <div class="body"><p>اگر داده باید در کارخانه بماند، تیم به توان پردازشی و نرم‌افزار مجاز در همان محل نیاز دارد. این شرط می‌تواند هزینهٔ اجرای پروژه را تغییر دهد.</p>
+ <p><b>نخستین فرصت بررسی</b> — امکان‌سنجی<br><b>زمان احتمالی بروز اثر</b> — همکاری آزمایشی، توسعه</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>برنامه پردازش بیرون کارخانه با ضوابط سازمان سازگار نیست.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>سیاست حفاظت از دادهٔ تولید، پردازش خارج از سایت را محدود می‌کند.</p><div class="links"></div></div>
+ <div><b>مانع</b><p>ممنوعیت انتقال داده به خارج از کارخانه</p></div>
+ <div><b>پیامد احتمالی</b><p>هزینهٔ سخت‌افزار محلی یا زمان تأیید محیط به برآورد افزوده می‌شود.</p><div class="links"><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a><a href="#E2" data-issue="E2">محدودیت دسترسی از راه دور</a><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>محیط پردازش مجاز و امکانات آن را پیش از برآورد هزینه مشخص کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>با واحد امنیت محیط داخلی مجاز تعیین و برنامهٔ پردازش را اصلاح کنید.</p>
+ <b>مسئول پیشنهادی</b> — تیم امنیت اطلاعات و مجری
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="E2" data-level="exec" data-topic="E" data-stage="3" data-keywords=" دورکاری حضور در محل remote محدودیت کار از راه دور E2" style="--tone:#126e88">
+ <small><bdi>E2</bdi> · اجرایی · امنیت و حکمرانی داده</small>
+ <h3><a href="#E2" data-issue="E2">محدودیت دسترسی از راه دور</a></h3>
+ <div class="body"><p>اگر هر بار بررسی خطا به حضور در کارخانه نیاز داشته باشد، زمان سفر و دریافت مجوز ورود هم به زمان رفع خطا اضافه می‌شود.</p>
+ <p><b>نخستین فرصت بررسی</b> — همکاری آزمایشی<br><b>زمان احتمالی بروز اثر</b> — توسعه، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>حضور مستمر در محل لازم است و هزینه آن محاسبه نشده است.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>سیاست دسترسی سازمان ارتباط بیرونی با شبکهٔ تولید را مجاز نمی‌داند.</p><div class="links"><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a></div></div>
+ <div><b>مانع</b><p>محدودیت دسترسی از راه دور</p></div>
+ <div><b>پیامد احتمالی</b><p>هر رفع خطا ممکن است به هماهنگی شیفت و سفر نیاز داشته باشد.</p><div class="links"><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>یک نوبت کار واقعی در محل انجام دهید و زمان حضور را برآورد کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>پشتیبانی محلی را آموزش دهید و زمان حضور را در برنامهٔ نگهداری لحاظ کنید.</p>
+ <b>مسئول پیشنهادی</b> — مدیر پروژه
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="E3" data-level="exec" data-topic="E" data-stage="6" data-keywords="Deployment نصب امنیت deploy مجوز نامشخص استقرار E3" style="--tone:#126e88">
+ <small><bdi>E3</bdi> · اجرایی · امنیت و حکمرانی داده</small>
+ <h3><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a></h3>
+ <div class="body"><p>اجازهٔ آزمایش روی یک رایانه لزوماً شامل اتصال به شبکهٔ تولید نمی‌شود. بررسی امنیتی ممکن است تغییر در روش نصب را ضروری کند.</p>
+ <p><b>نخستین فرصت بررسی</b> — استقرار<br><b>زمان احتمالی بروز اثر</b> — استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>نمونه آماده است ولی محیط تولید مجوز نصب ندارد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>محیط آزمایشی و شبکهٔ تولید دو فرایند تأیید جدا دارند.</p><div class="links"><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a></div></div>
+ <div><b>مانع</b><p>نامشخص بودن مجوز نصب سامانه</p></div>
+ <div><b>پیامد احتمالی</b><p>نمونهٔ موفق در محیط آزمایشی می‌ماند.</p><div class="links"><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>پیش از انتقال، فرایند تأیید و مسئول نصب را مشخص کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>فهرست الزامات نصب را با مسئول شبکه مرور و آزمون پذیرش امنیتی را برنامه‌ریزی کنید.</p>
+ <b>مسئول پیشنهادی</b> — واحد فناوری اطلاعات
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>تأخیر پاسخ و مصرف حافظه را روی دستگاه مقصد در شلوغ‌ترین شیفت اندازه بگیرید. آیا مهلت تصمیم رعایت می‌شود؟</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="F1" data-level="org" data-topic="F" data-stage="1" data-keywords="Human-in-the-loop تعارض منافع تضاد منافع امنیت شغلی مقاومت سازمانی Conflict of Interest Organizational Resistance تضاد منافع کارکنان نگرانی شغلی تعارض منافع و انگیزه‌ها F1" style="--tone:#ad425f">
+ <small><bdi>F1</bdi> · سازمانی · تضاد منافع و مقاومت سازمانی</small>
+ <h3><a href="#F1" data-issue="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</a></h3>
+ <div class="body"><p>مثلاً واحد تولید برای افزایش خروجی پاداش می‌گیرد، اما تیم نگهداری برای پیشگیری از خرابی به توقف کوتاه خط نیاز دارد. پیش از نسبت دادن مقاومت به افراد، کمبود وقت، محدودیت دسترسی و ابهام در نقش‌ها را هم بررسی کنید.</p>
+ <p><b>نخستین فرصت بررسی</b> — تعریف نیاز<br><b>زمان احتمالی بروز اثر</b> — همکاری آزمایشی، استقرار</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>ممکن است کارکنان از تغییر شغل یا کاهش اختیار بگویند یا دو واحد برای موفقیت پروژه معیارهای متفاوتی مطرح کنند.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>پاداش، اختیار یا مسئولیت یک واحد ممکن است با نتیجهٔ مورد انتظار پروژه همسو نباشد.</p><div class="links"></div></div>
+ <div><b>مانع</b><p>تضاد منافع کارکنان، واحدها و پیمانکاران</p></div>
+ <div><b>پیامد احتمالی</b><p>داده یا بازخورد ناقص می‌تواند کیفیت تصمیم مدل و اعتماد کاربران را کاهش دهد.</p><div class="links"><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a></div></div></div>
+ <h4>فرضیه‌هایی برای گفت‌وگو با کارکنان</h4><ul><li>تغییر پاداش یا درآمد</li><li>کاهش اختیار تصمیم‌گیری</li><li>کاهش وابستگی سازمان به یک فرد</li><li>آشکار شدن ضعف فرایند موجود</li><li>تعارض با منافع پیمانکار قبلی</li><li>نگرانی از شفاف شدن اطلاعات</li><li>ترس از جایگزینی نیروی انسانی</li><li>ناسازگاری شاخص‌های عملکرد واحدها</li></ul>
+
+ <h4>پیشگیری</h4><p>با افراد متأثر گفت‌وگو کنید و نقش آن‌ها در تصمیم نهایی را روشن کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>در گفت‌وگوی محرمانه موانع را بررسی و با مشارکت کارکنان مسئولیت‌ها و معیارهای ارزیابی را اصلاح کنید.</p>
+ <b>مسئول پیشنهادی</b> — مدیر واحد
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>در چه وضعیتی اپراتور باید بتواند تصمیم مدل را رد کند و چه کسی بازخورد او را می‌بیند؟</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="F2" data-level="org" data-topic="F" data-stage="3" data-keywords=" رابط جایگزین دانش ضمنی key person وابستگی به یک نفر F2" style="--tone:#ad425f">
+ <small><bdi>F2</bdi> · سازمانی · تضاد منافع و مقاومت سازمانی</small>
+ <h3><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a></h3>
+ <div class="body"><p>اگر فقط یک نفر مسیر دریافت داده و ارتباط با کارشناسان را بشناسد، غیبت او می‌تواند چند بخش پروژه را هم‌زمان متوقف کند.</p>
+ <p><b>نخستین فرصت بررسی</b> — همکاری آزمایشی<br><b>زمان احتمالی بروز اثر</b> — توسعه، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>توقف پاسخ یک نفر، دسترسی به داده و کارشناس را هم‌زمان متوقف می‌کند.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>مسیر درخواست‌ها مستند نشده و فقط یک نفر به اطلاعات لازم دسترسی دارد.</p><div class="links"><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a></div></div>
+ <div><b>مانع</b><p>وابستگی پروژه به یک نفر</p></div>
+ <div><b>پیامد احتمالی</b><p>غیبت رابط می‌تواند هم آزمون و هم رفع خطا را متوقف کند.</p><div class="links"><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>جانشین رابط و مسیر پیگیری درخواست معطل را تعیین کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>مجوز جانشین را از مسیر رسمی بگیرید و تحویل کار را تمرین کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="F3" data-level="org" data-topic="F" data-stage="3" data-keywords=" عدم همکاری حمایت مدیر مقاومت در برابر تغییر حمایت بدون تخصیص وقت F3" style="--tone:#ad425f">
+ <small><bdi>F3</bdi> · سازمانی · تضاد منافع و مقاومت سازمانی</small>
+ <h3><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a></h3>
+ <div class="body"><p>موافقت مدیر به‌خودی‌خود برای کارکنان وقت آزاد ایجاد نمی‌کند. اگر برنامهٔ شیفت تغییر نکند، پاسخ به درخواست تیم پروژه ممکن است به تعویق بیفتد.</p>
+ <p><b>نخستین فرصت بررسی</b> — همکاری آزمایشی<br><b>زمان احتمالی بروز اثر</b> — همکاری آزمایشی، توسعه</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مدیر موافق است ولی واحد اجرایی برای پروژه زمان ندارد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>برای همکاری با پروژه در برنامهٔ تولید زمان مشخصی منظور نشده است.</p><div class="links"><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a><a href="#F1" data-issue="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</a><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a></div></div>
+ <div><b>مانع</b><p>فاصله میان حمایت مدیریت و همکاری عملی</p></div>
+ <div><b>پیامد احتمالی</b><p>بازبینی داده یا آزمون میدانی عقب می‌افتد.</p><div class="links"><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>یک درخواست واقعی را تا دریافت پاسخ پیگیری و موانع را ثبت کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>با سرپرست شیفت برای یک بازهٔ آزمایشی و مسئول پاسخ‌گو توافق کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="G1" data-level="exec" data-topic="G" data-stage="4" data-keywords=" عدم توازن قدرت تعهدات ددلاین deadline عدم توازن تعهدات G1" style="--tone:#5b55ac">
+ <small><bdi>G1</bdi> · اجرایی · ریسک‌های حقوقی و قراردادی</small>
+ <h3><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a></h3>
+ <div class="body"><p>گاهی کارفرما زمان دسترسی به داده را تعیین می‌کند و برای تأخیر مجری هم جریمه در نظر می‌گیرد. اگر اثر تأخیر خود کارفرما در قرارداد روشن نباشد، مجری برای اصلاح موعد تحویل قدرت چانه‌زنی کمی دارد.</p>
+ <p><b>نخستین فرصت بررسی</b> — قرارداد<br><b>زمان احتمالی بروز اثر</b> — توسعه، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مجری برای تحویل محصول موعد مشخصی دارد، اما در قرارداد موعدی برای تأمین داده از سوی کارفرما تعیین نشده است.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>اختیار تعیین موعد و کنترل پیش‌نیازها نزد یک طرف است و ریسک تأخیر به طرف دیگر منتقل می‌شود.</p><div class="links"><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a><a href="#B3" data-issue="B3">انتشار فراخوان پیش از آماده‌سازی داده‌ها</a></div></div>
+ <div><b>مانع</b><p>عدم توازن قدرت و تعهدات در قرارداد</p></div>
+ <div><b>پیامد احتمالی</b><p>تأخیر تأمین داده ممکن است به اختلاف بر سر مسئولیت و هزینه تبدیل شود.</p><div class="links"><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>برای هر پیش‌نیاز، مسئول، موعد و اثر تأخیر را روشن کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>تاریخ درخواست و تحویل را مستند و برنامهٔ اصلاحی را با مشاور حقوقی بررسی کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="G2" data-level="exec" data-topic="G" data-stage="4" data-keywords=" داوری استقلال داور arbitration نبود استقلال داور G2" style="--tone:#5b55ac">
+ <small><bdi>G2</bdi> · اجرایی · ریسک‌های حقوقی و قراردادی</small>
+ <h3><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a></h3>
+ <div class="body"><p>وقتی یکی از طرفین دربارهٔ استقلال داور تردید دارد، حتی یک ارزیابی فنی دقیق هم ممکن است اختلاف را حل نکند.</p>
+ <p><b>نخستین فرصت بررسی</b> — قرارداد<br><b>زمان احتمالی بروز اثر</b> — تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>داور به یکی از طرفین وابسته است یا تخصص لازم را ندارد.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>رابطهٔ مالی یا سازمانی داور با یکی از طرفین روشن نشده است.</p><div class="links"><a href="#G3" data-issue="G3">نامشخص بودن نقش معرف در حل اختلاف</a></div></div>
+ <div><b>مانع</b><p>وابستگی داور به یکی از طرفین</p></div>
+ <div><b>پیامد احتمالی</b><p>اعتماد به ارزیابی کاهش می‌یابد و اختلاف طولانی می‌شود.</p><div class="links"></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>استقلال، تخصص و پذیرش مسئولیت داور را پیشاپیش بررسی کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>با مشاور حقوقی امکان اعلام تعارض و تعیین داور مورد توافق را بررسی کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="G3" data-level="exec" data-topic="G" data-stage="4" data-keywords=" معرف نهاد واسط میانجی intermediary ابهام در نقش واسطه G3" style="--tone:#5b55ac">
+ <small><bdi>G3</bdi> · اجرایی · ریسک‌های حقوقی و قراردادی</small>
+ <h3><a href="#G3" data-issue="G3">نامشخص بودن نقش معرف در حل اختلاف</a></h3>
+ <div class="body"><p>آشنایی با هر دو طرف به معرف اختیار تصمیم‌گیری نمی‌دهد. اگر نقش او روشن نباشد، طرفین ممکن است منتظر تصمیمی بمانند که او تعهدی به گرفتن آن ندارد.</p>
+ <p><b>نخستین فرصت بررسی</b> — قرارداد<br><b>زمان احتمالی بروز اثر</b> — تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>طرفین انتظار دارند نهادی که آن‌ها را به هم معرفی کرده است اختلافشان را حل کند، اما نقش آن نهاد مشخص نیست.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>نقش معرفی‌کننده و حدود اختیارش برای پیگیری اختلاف ثبت نشده است.</p><div class="links"></div></div>
+ <div><b>مانع</b><p>نامشخص بودن نقش معرف در حل اختلاف</p></div>
+ <div><b>پیامد احتمالی</b><p>طرفین حل مسئله را به فردی می‌سپارند که اختیار رسیدگی ندارد.</p><div class="links"><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>معرفی، نظارت و داوری را جداگانه تعریف و پذیرش هر نقش را بررسی کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>شرح نقش‌های پذیرفته‌شده را بازبینی و مسیر رسمی حل اختلاف را مشخص کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="G4" data-level="exec" data-topic="G" data-stage="4" data-keywords="Model ownership فسخ قرارداد فسق خاتمه termination ابهام در شرایط فسخ G4" style="--tone:#5b55ac">
+ <small><bdi>G4</bdi> · اجرایی · ریسک‌های حقوقی و قراردادی</small>
+ <h3><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a></h3>
+ <div class="body"><p>اگر بخشی از کار تحویل شده باشد، توقف پروژه پرسش‌هایی دربارهٔ پرداخت و استفاده از خروجی‌ها ایجاد می‌کند. پاسخ متفاوت طرفین می‌تواند تسویه را طولانی کند.</p>
+ <p><b>نخستین فرصت بررسی</b> — قرارداد<br><b>زمان احتمالی بروز اثر</b> — توسعه، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>هنگام توقف همکاری، تکلیف هزینه‌ها و کار انجام‌شده نامشخص است.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>پیش از امضا فقط دربارهٔ تحویل موفق مذاکره شده است.</p><div class="links"><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a></div></div>
+ <div><b>مانع</b><p>ابهام در شرایط پایان همکاری</p></div>
+ <div><b>پیامد احتمالی</b><p>حقوق استفاده از کار نیمه‌تمام و مبلغ تسویه محل اختلاف می‌شود.</p><div class="links"></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>شرایط خروج هر دو طرف، مهلت رفع مشکل و تسویه را با مشاور حقوقی بررسی کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>خروجی‌ها، پرداخت‌ها و مکاتبات را برای بررسی گزینه‌های قانونی گردآوری کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>حقوق استفاده، تغییر و انتقال هر جزء پس از پایان همکاری را با مشاور حقوقی جدا بررسی کنید.</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="H1" data-level="exec" data-topic="H" data-stage="4" data-keywords=" ددلاین مهلت زمان تحویل deadline موعد نامشخص تحویل H1" style="--tone:#387133">
+ <small><bdi>H1</bdi> · اجرایی · مدیریت چرخهٔ عمر پروژه</small>
+ <h3><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a></h3>
+ <div class="body"><p>وقتی موعد و محدودهٔ هر خروجی روشن نباشد، درخواست‌های تازه ممکن است تحویل بخش‌های آماده را هم عقب بیندازند.</p>
+ <p><b>نخستین فرصت بررسی</b> — قرارداد<br><b>زمان احتمالی بروز اثر</b> — توسعه، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>پروژه با هر درخواست تازه تمدید می‌شود.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>درخواست تغییر دامنه بدون بررسی اثر آن بر برنامه پذیرفته می‌شود.</p><div class="links"><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a><a href="#F3" data-issue="F3">فاصله میان حمایت مدیریت و همکاری عملی</a></div></div>
+ <div><b>مانع</b><p>نامشخص بودن موعد تحویل هر مرحله</p></div>
+ <div><b>پیامد احتمالی</b><p>تاریخ تحویل جابه‌جا می‌شود و هزینهٔ تیم افزایش می‌یابد.</p><div class="links"><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>موعد هر خروجی و روش بررسی تغییر دامنه را ثبت کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>دامنهٔ نسخهٔ جاری را تثبیت و درخواست‌های تازه را جداگانه زمان‌بندی کنید.</p>
+ <b>مسئول پیشنهادی</b> — مدیر پروژه
+
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="H2" data-level="exec" data-topic="H" data-stage="4" data-keywords="Model evaluation آزمون پذیرش تحویل معیار ارزیابی acceptance اختلاف بر سر پذیرش H2" style="--tone:#387133">
+ <small><bdi>H2</bdi> · اجرایی · مدیریت چرخهٔ عمر پروژه</small>
+ <h3><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></h3>
+ <div class="body"><p>مجری ممکن است دقت مدل را روی فایل آزمایشی بسنجد و کارفرما عملکرد آن را در شیفت واقعی ملاک بداند. این دو آزمون می‌توانند نتایج متفاوتی داشته باشند.</p>
+ <p><b>نخستین فرصت بررسی</b> — قرارداد<br><b>زمان احتمالی بروز اثر</b> — استقرار، تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>مجری کار را کامل می‌داند ولی کارفرما آن را قابل استفاده نمی‌داند.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>طرفین دربارهٔ دادهٔ آزمون، آستانه و محیط اجرا توافق نکرده‌اند.</p><div class="links"><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a><a href="#C3" data-issue="C3">فاصلهٔ زیاد میان ثبت داده‌ها</a><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a></div></div>
+ <div><b>مانع</b><p>اختلاف بر سر معیار پذیرش محصول</p></div>
+ <div><b>پیامد احتمالی</b><p>محصولی که در آزمایش پذیرفته شده ممکن است در خط تولید رد شود.</p><div class="links"></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>نمونه آزمون، حد قابل قبول، تأییدکننده و مهلت پاسخ را توافق کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>آزمون مشترکی روی شیفت واقعی طراحی و موارد اختلاف را ثبت کنید.</p>
+ <b>مسئول پیشنهادی</b> — کارفرما و مجری
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>هزینهٔ توقف بی‌مورد را با خسارت خرابی تشخیص‌داده‌نشده مقایسه کنید. آستانهٔ تصمیم چه تغییری می‌کند؟</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article><article id="H3" data-level="exec" data-topic="H" data-stage="7" data-keywords="Model drift MLOps Maintenance بازآموزی پایش افت عملکرد drift MLOps ابهام در نگهداری H3" style="--tone:#387133">
+ <small><bdi>H3</bdi> · اجرایی · مدیریت چرخهٔ عمر پروژه</small>
+ <h3><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></h3>
+ <div class="body"><p>تغییر مواد اولیه یا تنظیمات خط تولید می‌تواند دقت مدل را کاهش دهد. بدون پایش منظم، افت کیفیت ممکن است مدت‌ها دیده نشود.</p>
+ <p><b>نخستین فرصت بررسی</b> — تحویل و نگهداری<br><b>زمان احتمالی بروز اثر</b> — تحویل و نگهداری</p>
+ <h4>نشانه‌ای که می‌توان بررسی کرد</h4><p>پس از تغییر خط تولید، کسی مسئول بررسی افت عملکرد نیست.</p>
+ <h4>روابط علّی</h4><p>این مسیرها فرضیه‌اند. برای بررسی آن‌ها باید ترتیب رخدادها و توضیح‌های جایگزین را در پروژهٔ خود بسنجید.</p><div class="flow"><div><b>علت احتمالی</b><p>پس از تحویل، بودجه و مسئول پایش عملکرد تعیین نشده‌اند.</p><div class="links"><a href="#E2" data-issue="E2">محدودیت دسترسی از راه دور</a><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a></div></div>
+ <div><b>مانع</b><p>نامشخص بودن مسئول نگهداری سامانه</p></div>
+ <div><b>پیامد احتمالی</b><p>افت عملکرد دیر تشخیص داده می‌شود و کاربران به هشدارها بی‌اعتماد می‌شوند.</p><div class="links"></div></div></div>
+
+
+ <h4>پیشگیری</h4><p>مسئول پایش و فرایند گزارش و رفع مشکل را تعیین کنید.</p>
+ <h4>اقدام اصلاحی</h4><p>عملکرد فعلی را با نسخهٔ مرجع بسنجید و مسئول بازگشت به نسخهٔ امن را مشخص کنید.</p>
+ <b>مسئول پیشنهادی</b> — بهره‌بردار و مجری
+ <h4>پرسش‌های تکمیلی برای پژوهش</h4><p>عملکرد مدل قبل و بعد از تغییر مواد اولیه چگونه فرق می‌کند؟ نرخ خطا را بر حسب دوره مقایسه کنید.</p><p>آیا می‌توان نسخهٔ داده، کد و مدل مرتبط با یک پیش‌بینی را بازیابی و نسخهٔ قبلی را دوباره اجرا کرد؟</p><p>هزینهٔ بازبرچسب‌گذاری، محاسبات و تأیید نسخهٔ تازه بر عهدهٔ کیست و چه زمانی بازآموزی توجیه دارد؟</p>
+ <footer>منشأ مسئله — روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران<br>وضعیت شواهد — نیازمند بررسی مستقل<br>آخرین ویرایش <time dir="ltr">2026-12-22</time><p>علت‌ها، پیوندها و راهکارها تفسیر و پیشنهاد گردآورنده‌اند.</p><a href="#about">روش‌شناسی</a></footer>
+ </div></article></div></section>
+<section id="research"><h2>موضوعات پیشنهادی برای پژوهش در هوش مصنوعی</h2>
+<p>این پرسش‌ها دربارهٔ توسعه، ارزیابی، استقرار مدل و ارزش اقتصادی آن‌اند. هنوز برای آن‌ها شواهد میدانی مستقلی در این مجموعه نداریم. پیوندها برای مطالعهٔ بیشترند.</p>
+<details><summary>خطای حسگر و داده‌های پرت یا گمشده <small dir="ltr">Data quality</small></summary><p>آیا مقدار غیرعادی نشانهٔ خرابی است یا خطای ابزار؟ پیش از حذف آن، گزارش کالیبراسیون و تعمیرات را بررسی کنید.</p><p><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a></p><a dir="ltr" href="https://doi.org/10.1145/3458723">Gebru et al. — Datasheets for Datasets (2021)</a></details><details><summary>هزینه و اختلاف در برچسب‌گذاری <small dir="ltr">Data labeling</small></summary><p>دو متخصص مستقل خرابی را چگونه تعریف می‌کنند؟ زمان بازبینی اختلاف‌ها را در هزینهٔ هر نمونه حساب کنید.</p><p><a href="#A2" data-issue="A2">نبود رابط میان تیم فنی و تولید</a></p><a dir="ltr" href="https://doi.org/10.1145/3458723">Gebru et al. — Datasheets for Datasets (2021)</a></details><details><summary>نشت اطلاعات میان آموزش و آزمون <small dir="ltr">Data leakage</small></summary><p>آیا داده‌های یک خرابی در هر دو مجموعه قرار گرفته‌اند؟ پیش از پیش‌پردازش، مجموعه‌ها را بر اساس زمان یا دستگاه جدا کنید.</p><p><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a></p><a dir="ltr" href="https://scikit-learn.org/stable/common_pitfalls.html#data-leakage">scikit-learn — Common pitfalls and recommended practices</a></details><details><summary>نامتوازن بودن کلاس‌ها <small dir="ltr">Class imbalance</small></summary><p>آیا مدلی که همیشه وضعیت عادی را پیش‌بینی می‌کند هم دقت بالایی دارد؟ تعداد خرابی‌های از دست رفته را جدا گزارش کنید.</p><p><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a></p><a dir="ltr" href="https://doi.org/10.1145/3287560.3287596">Mitchell et al. — Model Cards for Model Reporting (2019)</a></details><details><summary>انتخاب معیار نامناسب <small dir="ltr">Model evaluation</small></summary><p>هزینهٔ توقف بی‌مورد را با خسارت خرابی تشخیص‌داده‌نشده مقایسه کنید. آستانهٔ تصمیم چه تغییری می‌کند؟</p><p><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></p><a dir="ltr" href="https://doi.org/10.1145/3287560.3287596">Mitchell et al. — Model Cards for Model Reporting (2019)</a></details><details><summary>افت عملکرد مدل در طول زمان <small dir="ltr">Model drift</small></summary><p>عملکرد مدل قبل و بعد از تغییر مواد اولیه چگونه فرق می‌کند؟ نرخ خطا را بر حسب دوره مقایسه کنید.</p><p><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></p><a dir="ltr" href="https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems">Sculley et al. — Hidden Technical Debt in Machine Learning Systems (2015)</a></details><details><summary>دشواری تبیین تصمیم <small dir="ltr">Explainability</small></summary><p>آیا اپراتور می‌تواند علت هشدار را با یک مشاهدهٔ مستقل بررسی کند؟ یک هشدار واقعی را همراه او مرور کنید.</p><p><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a></p><a dir="ltr" href="https://doi.org/10.6028/NIST.AI.100-1">NIST AI Risk Management Framework 1.0 (2023)</a></details><details><summary>نبود نسخه‌بندی و پایش <small dir="ltr">MLOps</small></summary><p>آیا می‌توان نسخهٔ داده، کد و مدل مرتبط با یک پیش‌بینی را بازیابی و نسخهٔ قبلی را دوباره اجرا کرد؟</p><p><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></p><a dir="ltr" href="https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems">Sculley et al. — Hidden Technical Debt in Machine Learning Systems (2015)</a></details><details><summary>تفاوت آزمایشگاه و کارخانه <small dir="ltr">Deployment</small></summary><p>تأخیر پاسخ و مصرف حافظه را روی دستگاه مقصد در شلوغ‌ترین شیفت اندازه بگیرید. آیا مهلت تصمیم رعایت می‌شود؟</p><p><a href="#E3" data-issue="E3">نامشخص بودن مجوز نصب سامانه</a></p><a dir="ltr" href="https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems">Sculley et al. — Hidden Technical Debt in Machine Learning Systems (2015)</a></details><details><summary>ناسازگاری با تجهیزات قدیمی <small dir="ltr">Legacy systems</small></summary><p>آیا رابط دستگاه قدیمی واحد و زمان ثبت را درست منتقل می‌کند؟ یک نمونه را از مبدأ تا مقصد دنبال کنید.</p><p><a href="#D1" data-issue="D1">نبود راهی برای دریافت داده از دستگاه</a></p><a dir="ltr" href="https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems">Sculley et al. — Hidden Technical Debt in Machine Learning Systems (2015)</a></details><details><summary>ابهام در بازگشت سرمایه <small dir="ltr">ROI</small></summary><p>پس از کسر هزینهٔ جمع‌آوری داده، پردازش و نگهداری، صرفه‌جویی نسبت به راهکار ساده‌تر چقدر است؟</p><p><a href="#B1" data-issue="B1">انتخاب راهکار پیش از شناخت مسئله</a></p></details><details><summary>توقف در مرحلهٔ اثبات مفهوم <small dir="ltr">PoC to production</small></summary><p>کدام بودجه، مجوز و مسئول برای عبور از نمونهٔ آزمایشی به سرویس پایدار لازم است؟</p><p><a href="#A3" data-issue="A3">انتظار تحویل فوری محصول</a></p></details><details><summary>نقش انسان در تصمیم <small dir="ltr">Human-in-the-loop</small></summary><p>در چه وضعیتی اپراتور باید بتواند تصمیم مدل را رد کند و چه کسی بازخورد او را می‌بیند؟</p><p><a href="#F1" data-issue="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</a></p><a dir="ltr" href="https://doi.org/10.6028/NIST.AI.100-1">NIST AI Risk Management Framework 1.0 (2023)</a></details><details><summary>ابهام در مالکیت مدل، وزن‌ها و کد <small dir="ltr">Model ownership</small></summary><p>حقوق استفاده، تغییر و انتقال هر جزء پس از پایان همکاری را با مشاور حقوقی جدا بررسی کنید.</p><p><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a></p></details><details><summary>هزینهٔ بازآموزی و نگهداری <small dir="ltr">Maintenance</small></summary><p>هزینهٔ بازبرچسب‌گذاری، محاسبات و تأیید نسخهٔ تازه بر عهدهٔ کیست و چه زمانی بازآموزی توجیه دارد؟</p><p><a href="#H3" data-issue="H3">نامشخص بودن مسئول نگهداری سامانه</a></p><a dir="ltr" href="https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems">Sculley et al. — Hidden Technical Debt in Machine Learning Systems (2015)</a></details></section>
+<section id="practice"><h2>پیش از قرارداد اصلی چه چیزی را امتحان کنیم؟</h2>
+<div class="grid"><div><h3>آماده‌سازی درون سازمان</h3><p>نمایندهٔ تولید، متخصص داده و مسئول فناوری با هم نیازها را بررسی می‌کنند. خروجی این مرحله فهرست مسائل اولویت‌دار، نمونهٔ دادهٔ قابل استفاده و مجوزهای لازم است. برای بررسی گستردهٔ یک سازمان، در روایت اولیه بازهٔ ۶ تا ۱۲ ماه پیشنهاد شده است.</p><ul><li>نمایندهٔ تولید هزینه و دفعات توقف را از گزارش شیفت استخراج کند.</li><li>مهندس داده نمونه را با رخدادهای واقعی تطبیق دهد و مسئول امنیت محل پردازش را تأیید کند.</li><li>مدیر پروژه یک مسئله را با توجه به ارزش و دسترسی به داده انتخاب و موارد حل‌نشده را ثبت کند.</li></ul></div><div><h3>همکاری آزمایشی با مجری</h3><p>برای یک مسئلهٔ مشخص، یک تا دو ماه همکاری آزمایشی در نظر بگیرید. پیش از شروع، محدوده، هزینه، محرمانگی، دسترسی و خروجی آزمایش را روشن کنید. در پایان، بین شروع پروژه، رفع پیش‌نیازها و توقف همکاری تصمیم بگیرید. هر دو بازه پیشنهادی‌اند و به پیچیدگی کار بستگی دارند.</p><ul><li>یک دستگاه و یک تصمیم را انتخاب کنید. معیار آزمون و قاعدهٔ توقف آزمایش را بنویسید.</li><li>جریان داده را در یک شیفت واقعی بررسی و عملکرد مدل را با روش فعلی مقایسه کنید.</li><li>هزینهٔ خطا، محدودیت نصب و برنامهٔ پشتیبانی را با طرفین مرور و تصمیم بعدی را ثبت کنید.</li></ul></div></div>
+<table><caption>دو نگاه به یک پروژهٔ فرضی</caption><thead><tr><th>برداشت احتمالی کارفرما</th><th>پرسش تیم فنی</th></tr></thead><tbody><tr><td>داده داریم.</td><td>چه بخشی از داده قابل دریافت و برای این تصمیم قابل استفاده است؟</td></tr><tr><td>مدل باید همیشه درست جواب بدهد.</td><td>مدل خطا می‌کند. در چه شرایطی تصمیم را به انسان می‌سپاریم؟</td></tr><tr><td>نمونهٔ اولیه آماده است.</td><td>آیا اتصال، امنیت و پشتیبانی در محیط واقعی آزموده شده‌اند؟</td></tr><tr><td>سه ماه برای پروژه کافی است.</td><td>آماده‌سازی داده واقعاً چقدر زمان می‌برد؟</td></tr><tr><td>دقت ۹۵ درصد عالی است.</td><td>هزینهٔ هشدار اشتباه و از دست دادن یک خرابی چقدر است؟</td></tr><tr><td>پروژه تحویل داده شد.</td><td>بعد از تغییر خط تولید چه کسی افت عملکرد را تشخیص می‌دهد؟</td></tr></tbody></table></section>
+<section id="check"><h2>سنجش آمادگی</h2><p>فقط با داشتن شواهد «بله» را انتخاب کنید. پاسخ «نامشخص» یعنی باید بررسی کنید. سؤال‌های بی‌پاسخ وارد نتیجه نمی‌شوند.</p>
+ <div class="projects interactive"><label><input type="checkbox" id="persist"> ذخیرهٔ پاسخ‌ها فقط در این مرورگر</label>
+ <div id="saved" hidden><select id="projects" aria-label="پروژه"></select>
+ <button id="newProject">پروژهٔ جدید</button><button id="deleteProject">حذف پروژه</button></div>
+ <span id="notice" role="status"></span></div>
+ <form autocomplete="off"><div class="tabs interactive"><button type="button" data-step="0">۱. تعریف مسئله و تیم</button><button type="button" data-step="1">۲. داده و دسترسی</button><button type="button" data-step="2">۳. همکاری و قرارداد</button><button type="button" data-step="3">۴. داوری و تحویل</button></div>
+ <div class="step"><h3>تعریف مسئله و تیم</h3><fieldset data-action="یک تصمیم واقعی و نتیجهٔ مطلوب آن را ثبت کنید." data-critical="true"><legend>آیا طرفین بر یک نمونهٔ مشخص از نتیجهٔ مطلوب توافق دارند؟ <small>پیش‌نیاز ضروری</small></legend>
+ <div class="options"><label><input type="radio" name="result" value="0">بله</label><label><input type="radio" name="result" value="1">خیر</label><label><input type="radio" name="result" value="2">نامشخص</label><a href="#A1" data-issue="A1">تفاوت برداشت کارفرما و مجری از مسئله و موفقیت پروژه</a></div></fieldset><fieldset data-action="حدود اختیار مسئول داخلی را مکتوب کنید." data-critical="false"><legend>آیا مسئول داخلی اختیار هماهنگی میان واحدها را دارد؟ </legend>
+ <div class="options"><label><input type="radio" name="authority" value="0">بله</label><label><input type="radio" name="authority" value="1">خیر</label><label><input type="radio" name="authority" value="2">نامشخص</label><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a></div></fieldset><fieldset data-action="بازهٔ هفتگی پیگیری را با مدیر او هماهنگ کنید." data-critical="false"><legend>آیا برای پیگیری پروژه در برنامهٔ مسئول داخلی وقت تعیین شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="time" value="0">بله</label><label><input type="radio" name="time" value="1">خیر</label><label><input type="radio" name="time" value="2">نامشخص</label><a href="#B2" data-issue="B2">نبود مسئول پیگیری در سازمان</a></div></fieldset></div><div class="step"><h3>داده و دسترسی</h3><fieldset data-action="نمونه‌ها را با فهرست رخدادهای خط تطبیق دهید." data-critical="true"><legend>آیا نمونهٔ داده، رخداد هدف را پوشش می‌دهد؟ <small>پیش‌نیاز ضروری</small></legend>
+ <div class="options"><label><input type="radio" name="coverage" value="0">بله</label><label><input type="radio" name="coverage" value="1">خیر</label><label><input type="radio" name="coverage" value="2">نامشخص</label><a href="#C1" data-issue="C1">کمبود نمونه از رخدادهای مهم</a></div></fieldset><fieldset data-action="زمان و واحد اندازه‌گیری را با متخصص فرایند بازبینی کنید." data-critical="false"><legend>آیا کیفیت داده را همراه متخصص فرایند بررسی کرده‌اید؟ </legend>
+ <div class="options"><label><input type="radio" name="quality" value="0">بله</label><label><input type="radio" name="quality" value="1">خیر</label><label><input type="radio" name="quality" value="2">نامشخص</label><a href="#C2" data-issue="C2">کیفیت نامعلوم داده‌ها</a></div></fieldset><fieldset data-action="وقفه‌های دریافت را در یک شیفت ثبت کنید." data-critical="false"><legend>آیا دریافت پیوستهٔ داده در عمل آزمایش شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="stream" value="0">بله</label><label><input type="radio" name="stream" value="1">خیر</label><label><input type="radio" name="stream" value="2">نامشخص</label><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a></div></fieldset><fieldset data-action="تأیید محل پردازش را از مسئول امنیت بگیرید." data-critical="true"><legend>آیا محل مجاز پردازش داده مشخص است؟ <small>پیش‌نیاز ضروری</small></legend>
+ <div class="options"><label><input type="radio" name="place" value="0">بله</label><label><input type="radio" name="place" value="1">خیر</label><label><input type="radio" name="place" value="2">نامشخص</label><a href="#E1" data-issue="E1">ممنوعیت انتقال داده به خارج از کارخانه</a></div></fieldset><fieldset data-action="هزینهٔ حضور و سفر را جدا برآورد کنید." data-critical="false"><legend>آیا هزینهٔ حضور در محل برآورد شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="cost" value="0">بله</label><label><input type="radio" name="cost" value="1">خیر</label><label><input type="radio" name="cost" value="2">نامشخص</label><a href="#E2" data-issue="E2">محدودیت دسترسی از راه دور</a></div></fieldset></div><div class="step"><h3>همکاری و قرارداد</h3><fieldset data-action="نگرانی کارکنان را در گفت‌وگویی محرمانه بررسی کنید." data-critical="false"><legend>آیا نظر کارکنان متأثر از پروژه را شنیده‌اید؟ </legend>
+ <div class="options"><label><input type="radio" name="voice" value="0">بله</label><label><input type="radio" name="voice" value="1">خیر</label><label><input type="radio" name="voice" value="2">نامشخص</label><a href="#F1" data-issue="F1">تضاد منافع کارکنان، واحدها و پیمانکاران</a></div></fieldset><fieldset data-action="جانشین رابط را معرفی کنید." data-critical="false"><legend>آیا رابط جایگزین تعیین شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="backup" value="0">بله</label><label><input type="radio" name="backup" value="1">خیر</label><label><input type="radio" name="backup" value="2">نامشخص</label><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a></div></fieldset><fieldset data-action="زمان و مسئول ارجاع درخواست را تعیین کنید." data-critical="false"><legend>آیا مسیر پیگیری درخواست بی‌پاسخ روشن است؟ </legend>
+ <div class="options"><label><input type="radio" name="route" value="0">بله</label><label><input type="radio" name="route" value="1">خیر</label><label><input type="radio" name="route" value="2">نامشخص</label><a href="#F2" data-issue="F2">وابستگی پروژه به یک نفر</a></div></fieldset><fieldset data-action="برای هر پیش‌نیاز یک موعد بنویسید." data-critical="false"><legend>آیا موعد تأمین هر پیش‌نیاز ثبت شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="due" value="0">بله</label><label><input type="radio" name="due" value="1">خیر</label><label><input type="radio" name="due" value="2">نامشخص</label><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a></div></fieldset></div><div class="step"><h3>داوری و تحویل</h3><fieldset data-action="تعارض منافع احتمالی داور را بررسی کنید." data-critical="false"><legend>آیا استقلال داور بررسی شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="neutral" value="0">بله</label><label><input type="radio" name="neutral" value="1">خیر</label><label><input type="radio" name="neutral" value="2">نامشخص</label><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a></div></fieldset><fieldset data-action="سابقهٔ ارزیابی مشابه را بررسی کنید." data-critical="false"><legend>آیا داور تخصص مرتبط دارد؟ </legend>
+ <div class="options"><label><input type="radio" name="expert" value="0">بله</label><label><input type="radio" name="expert" value="1">خیر</label><label><input type="radio" name="expert" value="2">نامشخص</label><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a></div></fieldset><fieldset data-action="پذیرش نقش را مستند کنید." data-critical="false"><legend>آیا داور نقش خود را پذیرفته است؟ </legend>
+ <div class="options"><label><input type="radio" name="consent" value="0">بله</label><label><input type="radio" name="consent" value="1">خیر</label><label><input type="radio" name="consent" value="2">نامشخص</label><a href="#G2" data-issue="G2">وابستگی داور به یکی از طرفین</a></div></fieldset><fieldset data-action="شرایط فسخ را با مشاور حقوقی مرور کنید." data-critical="false"><legend>آیا شرایط فسخ برای دو طرف روشن است؟ </legend>
+ <div class="options"><label><input type="radio" name="exit" value="0">بله</label><label><input type="radio" name="exit" value="1">خیر</label><label><input type="radio" name="exit" value="2">نامشخص</label><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a></div></fieldset><fieldset data-action="تکلیف هزینهٔ کار نیمه‌تمام را روشن کنید." data-critical="false"><legend>آیا روش تسویه هنگام توقف کار مشخص است؟ </legend>
+ <div class="options"><label><input type="radio" name="payment" value="0">بله</label><label><input type="radio" name="payment" value="1">خیر</label><label><input type="radio" name="payment" value="2">نامشخص</label><a href="#G4" data-issue="G4">ابهام در شرایط پایان همکاری</a></div></fieldset><fieldset data-action="برای هر خروجی تاریخ تعیین کنید." data-critical="false"><legend>آیا تاریخ تحویل هر خروجی تعیین شده است؟ </legend>
+ <div class="options"><label><input type="radio" name="delivery" value="0">بله</label><label><input type="radio" name="delivery" value="1">خیر</label><label><input type="radio" name="delivery" value="2">نامشخص</label><a href="#H1" data-issue="H1">نامشخص بودن موعد تحویل هر مرحله</a></div></fieldset><fieldset data-action="یک نمونهٔ آزمون مشترک تهیه کنید." data-critical="false"><legend>آیا آزمون پذیرش مورد توافق است؟ </legend>
+ <div class="options"><label><input type="radio" name="accept" value="0">بله</label><label><input type="radio" name="accept" value="1">خیر</label><label><input type="radio" name="accept" value="2">نامشخص</label><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></fieldset><fieldset data-action="مهلت پاسخ را ثبت کنید." data-critical="false"><legend>آیا مهلت اعلام نظر دربارهٔ تحویل مشخص است؟ </legend>
+ <div class="options"><label><input type="radio" name="reply" value="0">بله</label><label><input type="radio" name="reply" value="1">خیر</label><label><input type="radio" name="reply" value="2">نامشخص</label><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div></fieldset></div>
+ <div class="tools interactive"><button id="prev" type="button">قبلی</button><button id="next" class="solid" type="button">بعدی</button>
+ <button type="reset">بازنشانی پاسخ‌ها</button></div></form>
+ <div id="report" class="interactive"><h3>گزارش آمادگی پروژه <span id="projectName"></span></h3>
+ <output></output><p>پاسخ منفی به پیش‌نیاز ضروری به‌عنوان مانع و سایر پاسخ‌های منفی به‌عنوان اقدام ثبت می‌شوند. این دسته‌بندی پیشنهادی است و حکم شروع یا توقف پروژه نیست.</p>
+ <div id="results"><div><h4>مانع اجرای پروژه</h4><ul></ul></div><div><h4>نیازمند اقدام</h4><ul></ul></div><div><h4>نیازمند بررسی</h4><ul></ul></div><div><h4>تأییدشده</h4><ul></ul></div></div></div>
+ <div class="tools interactive"><button id="download"><img width="20" height="20" alt="" src="icons/download.svg">دریافت گزارش</button><button id="pdf"><img width="20" height="20" alt="" src="icons/printer.svg">چاپ گزارش / PDF</button></div></section>
+<section id="cases"><h2>پروژه‌های هوش مصنوعی در صنعت ایران کجا گیر می‌کنند؟</h2>
+<small>مثال فرضی برای تحلیل، بدون ادعای گزارش یک مورد واقعی</small>
+<h3>چطور یک محدودیت فنی به اختلاف قراردادی تبدیل می‌شود؟</h3><p>فرض کنید هدف، هشدار پیش از خرابی دستگاه است. تیم فنی یک فایل نمونه دریافت کرده، اما کنترل‌گر امکان ثبت پیوسته مقادیر را ندارد. اگر موعد تحویل مستقل از دسترسی به داده تعیین شده باشد، محدودیت تجهیز می‌تواند به اختلاف قراردادی تبدیل شود. پیش از تعهد، دریافت منظم داده را در محیط مجاز آزمایش کنید.</p><div class="links"><a href="#D2" data-issue="D2">محدودیت ظرفیت کنترل‌گر صنعتی</a><a href="#D3" data-issue="D3">قطع شدن جریان داده در زمان بهره‌برداری</a><a href="#G1" data-issue="G1">عدم توازن قدرت و تعهدات در قرارداد</a><a href="#H2" data-issue="H2">اختلاف بر سر معیار پذیرش محصول</a></div>
+<p>هنوز مطالعهٔ موردی مستقلی برای انتشار نداریم. تجربهٔ مستند خود را بدون اطلاعات شناسایی‌کننده پیشنهاد کنید.</p></section>
+<section id="about"><h2>روش‌شناسی</h2><p>این نسخه بر پایه یک روایت میدانی و یادداشت‌های گردآورنده درباره اجرای پروژه‌های صنعتی تهیه شده است. مثال‌ها و اقدام‌های پیشنهادی برای بررسی مسئله‌اند. از این مجموعه نمی‌توان فراوانی مشکلات یا رتبه آن‌ها را در کل صنعت ایران نتیجه گرفت. تأخیر در همکاری نیز به‌تنهایی نشانه کارشکنی یا تضاد منافع نیست. موضوعات قراردادی برای گفت‌وگو با مشاور حقوقی مطرح شده‌اند.</p><p>هر مانع با یک شناسهٔ پایدار، سطح، نخستین زمان بررسی و مراحل اثرگذاری ثبت شده است. برای اعتبارسنجی، تجربه‌های مستقل، نمونه‌های مخالف و نتایج اندازه‌گیری‌شده لازم‌اند.</p>
+<h3>منابع و مطالعهٔ بیشتر</h3><p>تنها منبع میدانی این نسخه روایت اولیه است. آثار دیگر چارچوب‌ها و روش‌های عمومی‌اند و وضعیت صنایع ایران را اثبات نمی‌کنند.</p><ul><li>روایت میدانی و یادداشت‌های گردآورنده دربارهٔ پروژه‌های صنعتی ایران</li><li><a dir="ltr" href="https://doi.org/10.6028/NIST.AI.100-1">NIST AI Risk Management Framework 1.0 (2023)</a></li><li><a dir="ltr" href="https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems">Sculley et al. — Hidden Technical Debt in Machine Learning Systems (2015)</a></li><li><a dir="ltr" href="https://doi.org/10.1145/3287560.3287596">Mitchell et al. — Model Cards for Model Reporting (2019)</a></li><li><a dir="ltr" href="https://scikit-learn.org/stable/common_pitfalls.html#data-leakage">scikit-learn — Common pitfalls and recommended practices</a></li><li><a dir="ltr" href="https://doi.org/10.1145/3458723">Gebru et al. — Datasheets for Datasets (2021)</a></li></ul>
+<h3>مشارکت در تکمیل اطلس</h3><p>برای گسترش این راهنما، تجربه‌ای از حوزهٔ کاری خود ثبت کنید. توضیح دهید چه کسانی درگیر بودند، مانع در چه مرحله‌ای پدید آمد و چه اثری داشت. اگر راهی را امتحان کرده‌اید، نتیجه و در صورت امکان پیوند یک منبع عمومی را هم بنویسید. نام افراد و اطلاعات محرمانه را حذف کنید.</p><a class="solid" href="https://github.com/sajzeak/Iran-AI/issues/new">ثبت تجربه در گیت‌هاب</a></section>
+</main>
+<dialog id="side" aria-labelledby="record-title"><div class="tools"><button id="close" type="button" title="بستن" aria-label="بستن"><img width="20" height="20" alt="" src="icons/x.svg"></button><button id="share"><img width="20" height="20" alt="" src="icons/share-2.svg">کپی پیوند</button><span role="status" id="copied"></span></div><div id="detail"></div></dialog>
+</body></html>
