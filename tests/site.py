@@ -43,6 +43,12 @@ with tempfile.TemporaryDirectory() as tmp, sync_playwright() as pw:
         p.set_viewport_size(dict(width=width, height=950))
         p.goto(url)
         p.wait_for_selector("#groups button")
+        assert "نسخهٔ ۱" in p.inner_text(".version")
+        p.click("#index summary")
+        assert p.locator(".directory a").count() == 25
+        p.click('.directory a[href="#C1"]')
+        assert d["items"][6]["why"] in p.inner_text("#C1")
+        p.click("#topic")
         p.evaluate("document.fonts.ready")
 
         def layout():

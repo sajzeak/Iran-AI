@@ -436,3 +436,35 @@ output {
     break-after: avoid;
   }
 }
+.version {
+  white-space: nowrap;
+  font-size: 14px;
+  color: var(--sea);
+  background: var(--mint);
+  padding: 2px 10px;
+  border-radius: 16px;
+}
+summary {
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+}
+.directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 24px;
+}
+.directory a {
+  display: block;
+  margin-top: 8px;
+}
+@media (max-width: 1050px) {
+  nav a { display: none; }
+}
+@media (max-width: 480px) {
+  nav strong { gap: 6px; font-size: 14px; }
+  nav i, nav button img { display: none; }
+}
+@media print {
+  #index { display: none; }
+}
